@@ -1,0 +1,882 @@
+\documentclass[10pt,a4paper]{article}
+\newtheorem{theorem}{{\sc Theorem}}
+\newcommand{\bt}{\begin{theorem}}
+\newcommand{\et}{\end{theorem}}
+%\setlength{\textheight}{600pt} \setlength{\textwidth}{400pt}
+\newcommand{\newsection}[1]{\setcounter{equation}{0} \setcounter{theorem}{0}
+\section{#1}}
+%\renewcommand{\theequation}{\thesection .\arabic{equation}}
+\renewcommand{\thetheorem}{\thesection .\arabic{theorem}}
+\renewcommand{\baselinestretch}{1.1}
+\newcommand {\nnb }{\nonumber}
+\newcommand{\beq}{\begin{equation}}
+\newcommand{\eeq}{\end{equation}}
+\newcommand{\lgl}{\langle}
+\newcommand{\rgl}{\rangle}
+\newcommand{\NI}{\noindent}
+\newcommand{\bea}{\begin{eqnarray}}
+\newcommand{\eea}{\end{eqnarray}}
+\newcommand{\Del}{\Delta}
+\newcommand{\del}{\delta}
+\newcommand{\bta}{\beta}
+\newcommand{\sgm}{\sigma}
+\newcommand{\Sgm}{\Sigma}
+\newcommand{\pal}{\partial}
+\newcommand{\gma}{\gamma}
+\newcommand{\Gma}{\Gamma}
+\newcommand{\omg}{\omega}
+\newcommand{\Omg}{\Omega}
+\newcommand{\ot}{\otimes}
+\newcommand{\dg}{\dagger}
+\newcommand{\biot}{\bigotimes}
+\newcommand{\op}{\oplus}
+\newcommand{\lmd}{\lambda}
+\newcommand{\Lmd}{\Lambda}
+\newcommand{\tha}{\theta}
+\newcommand{\Tha}{\Theta}
+\newcommand{\al}{\alpha}
+\newcommand{\fal}{\forall}
+\newcommand{\ity}{\infty}
+\newcommand{\raro}{\rightarrow}
+\newcommand {\Raro}{\Rightarrow}
+\newcommand{\lra}{\Longrightarrow}
+\newcommand{\sbs}{\subset}
+\newcommand{\seq}{\subseteq}
+\newcommand{\llra}{\Longleftrightarrow}
+\newcommand{\vpp}{\vskip -.5em}
+\newcommand{\vsp}{\vskip 1em}
+\newcommand{\vspp}{\vskip 2em}
+\newcommand{\ul}{\underline}
+\newcommand{\ol}{\overline}
+\newcommand{\ve}{\varepsilon}
+
+\newcommand{\ben}{\begin{eqnarray*}}
+\newcommand{\een}{\end{eqnarray*}}
+\newtheorem{thm}{Theorem}
+\newtheorem{lem}{Lemma}
+\newtheorem{cor}{Corollary}
+\newtheorem{defn}{Definition}
+\newcommand{\noi}{\noindent}
+\newcommand{\pf}{{\bf Proof}}
+\renewcommand{\&}{and}
+
+%\setlength{\oddsidemargin}{0in} \setlength{\textwidth}{6.5in}
+%\setlength{\topmargin}{0in} \setlength{\textheight}{8.4in}
+\pagestyle{myheadings} \markright{{\sl }}\sloppy
+\setlength\parindent{24pt}
+
+%\usepackage{emlines}
+\usepackage{amssymb}
+\usepackage{amsmath}
+\usepackage{graphics}
+%\usepackage{parskip}
+\usepackage{latexsym}
+\usepackage{amsfonts}
+\usepackage{amsthm}
+\usepackage{graphicx}
+\usepackage{lscape}
+\usepackage{setspace} 
+\usepackage{multirow}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{xcolor}
+\usepackage[colorlinks=true,citecolor=blue,urlcolor=blue,linkcolor=blue]{hyperref}
+\usepackage{apacite}
+%\usepackage{subfigure}
+\usepackage{subfig}
+\usepackage{threeparttable}
+\usepackage[sort&compress]{natbib}
+\usepackage{bigints}
+\usepackage{geometry}
+    %\usepackage{showframe} %This line can be used to clearly show the new margins
+\doublespacing
+    \newgeometry{vmargin={20mm}, hmargin={20mm,20mm}} 
+\usepackage{endnotes}
+%\let\footnote=\endnote
+
+\date{}
+
+\begin{document}
+
+
+
+\begin{titlepage}
+\title{Trade and Environmental Policies with Special Interest Politics: A case of Asymmetric Information}%\footnote{\emph{Acknowledgement}:- We would like to thank Sugata Dasgupta, Amlan Gupta, Sonali Roy, Debabrata Pal and two anonymous referee for detailed comments and audience for their valuable comments at 3rd International conference on South Asian Economic Development-2017 at SAU, New Delhi and PPEP-2017 conference at NIPFP. The usual disclaimer applies.}}
+\author{Meeta Keswani Mehra\footnote {Professor of Economics, Centre for International Trade and Development, Jawaharlal Nehru University, New Delhi- 110067. Email: \href{mailto:meetakm@mail.jnu.ac.in}{meetakm@mail.jnu.ac.in}} \and Gaurav Bhattacharya\footnote{Assistant Professor, Ahmedabad University, Ahmedabad- 380009. Email: \href{mailto:gaurav.bhattacharya@ahduni.edu.in}{gaurav.bhattacharya@ahduni.edu.in}} \thanks{We wish to thank Anirban Mitra, Sebastian Dullien, and Sushama Murty for their helpful comments.}}  
+\maketitle
+
+\begin{abstract}{{\renewcommand{\baselinestretch}{1}}}
+This paper presents a simple model on the political economy of trade and environmental policies in the presence of asymmetric information. Information asymmetries stem from the preference of the incumbent government towards welfare of the average voter and political contributions made by special interest groups. Special interest groups are owners of sector-specific factors of production used to produce traded goods and there exist negative production externalities. The politically motivated government uses trade and environmental policies to regulate trade flows and environmental quality, respectively. Results show that information asymmetries work in favour of special interest groups as they guarantee laxer environmental policy in comparison to the baseline scenario of complete information. Trade policy, on the other hand, is invariant of the information on the incumbent's preference over aggregate social welfare and reflect terms of trade effects and effects associated with production externalities. The downward distortion in environmental policy worsens environmental quality.
+ 
+
+
+\vspace{5mm}
+
+\noindent \emph{JEL Classification}: C7, D82, F18, P16.
+
+\vspace{5mm}
+\noindent \emph{Keywords:} Special Interest Groups, Trade Policy, Environmental Policy, Non-cooperative Equilibrium, Asymmetric Information.
+\end{abstract}
+\thispagestyle{empty}
+\end{titlepage}
+
+\renewcommand{\thepage}{\arabic{page}}
+\pagestyle{myheadings}
+\newpage
+
+\section{Introduction}
+Why are nations increasingly espousing anti-globalisation measures in recent times? One of the primary reasons for this move has been the upsurge of nationalism and economic conservatism worldwide. Such nationalistic fervour is coupled with growing scepticism towards globalisation, international treaties on issues such as climate change, fairly liberal trade and investment policies, and a rise in the patronage of local goods and services against imports. In the economic sphere, nationalism and conservatism manifest through inward-looking policies such as erecting tariff walls, imposing quota restrictions and even sanctions, granting production and export subsidies, choosing lax environmental regulations, restricting foreign investment and foreign ownership of domestic assets, and soft promotion of autarky. These policies are directed to protect domestic interests from foreign competition. Moreover, the advocates of protectionist policies also consider radical environmentalism as anti-industry as it affects the competitiveness of domestic industries. Such sentiments, in turn, serve as an ideal ground for rent-seeking activities by small but concentrated and well-organised interest groups who bargain over both domestic and international policies chosen by the regulator. These groups offer a menu of campaign contributions to the regulator, contingent upon an array of policy outcomes, to sway policies in their favour. While it is necessary for the interest groups to have adequate resources to influence the policy outcomes, there exists uncertainty over the type of regulator, that is, whether the preference of the regulator over any policy exactly aligns with the expectation of the interest group. This forms the crux of the present study, which models the interaction between special interest groups and the regulator to determine equilibrium trade and environmental policies. 
+
+The severe wave of anti-globalisation hit the world with the victory of Donald Trump as the United States (US) President in the year 2017. Around the same time, several key economies witnessed the rise of populist political parties such as the National Front in France, the Alternative for Germany in Germany, the Swedish Democratic Party in Sweden, and Austria’s Freedom Party, whose ideology is centred around economic conservatism and right-wing nationalism. The Brexit movement and the associated Euroscepticism, the US withdrawal from the Trans-Pacific Partnership (TPP), Trump’s inward-looking policies marked with phrases such as ‘America First’ and ‘Make America Great Again’, and Modi’s ‘Atmanirbhar Bharat’ and ‘Make-in-India’ policy testify the strong opposition to globalisation as well as the reversal of global order both at the political and economic front. The recent pandemic also fuelled anti-globalisation sentiments due to rising inequalities within and across nations \citep{ciravegna2022world}. This casts doubt on the role of supranational institutions such as the World Trade Organisation (WTO), the International Monetary Fund (IMF), and the World Bank (WB).  Although there has been a vast array of disputes relating to the violation of clauses of the WTO, the present scenario is unprecedented in terms of its severity and overtness. What is more worrisome is that such conservatism and perceived threats from globalisation are accompanied by mistrust surrounding global warming and climate change in the West, especially in the US. \cite{huber2020role}  argues that populist ideologies fail to acknowledge climate change and the need for action. This is in sharp contrast to the left-leaning ideologies, which not only recognise transboundary environmental problems but also exhibit stronger inequality aversion towards the allocation of abatement costs across nations who are members of International Environmental Agreements (IEA) \citep{borger2024equity}. Climate sceptics are of the view that the narrative of human activities impinging on climate change is unfounded and misleading. With the US taking the lead, there are misgivings that environmentalists and climate scientists have twisted facts and science to support and promote hysteria about climate change in order to protect their research funding and ideology. For example, under Trump’s administration, the US had withdrawn from the Paris Agreement (2016). Moreover, the US did not ratify the Kyoto Protocol (1997). One possible reason behind such notions is that conservative governments care more about economic growth than environmental protection since it is considered to be anti-growth \citep{farzin2014does, wen2016does, bohmelt2022environmental, wang2022influence, wang2022impact}.
+
+There are several instances worldwide that corroborate the rise in protectionism and conservative policy stances. In early 2018, the US unilaterally imposed import tariffs of 25 per cent on steel and 10 per cent on aluminium in the name of fair trade and national security. This was followed by the US pursuing India at the WTO for unfair trade practices in the form of export subsidies in sectors like steel, pharmaceuticals, information technology, chemicals and textiles. Such actions triggered retaliation by China and India in due course of time. India announced a hike in tariffs on 29 US items including almonds, apples and phosphoric acid in June 2018. Around the same time, China slapped additional duties on 659 American products including agricultural products, vehicles, aquatic products, chemicals, medical equipment and energy products \citep{CWS} (CWS, 2018). Post Trump’s defeat in the presidential elections in 2021, the Biden administration has largely continued and even reinvigorated Trump’s policies to restrict trade. This has been reflected in the actions and (in)actions of the government such as perpetuating discriminatory tariffs on imports from China, Turkey, and India; converting tariffs on steel and aluminium imports from the European Union (EU), the United Kingdom (UK), Japan, and South Korea into voluntary export restraints and quotas; hesitance towards re-joining the TPP; enacting subsidy programmes for domestic industries; imposing capital controls and stricter rules of origin in the automotive sector \citep{schoenbaum2023biden}. Even for emerging economies like India, the move towards protectionism is discernible. The average most favoured nations (MFN) tariffs for India rose from 13 per cent in 2014 to nearly 18 per cent in 2020. Domestic protection has been the highest in the agricultural sector at 35 per cent, followed by low-skill manufacturing at 10 per cent. Moreover, India turned down the free trade agreement known as the Regional Comprehensive Economic Partnership (RCEP) and withdrew from a mega-trade deal with the Association of Southeast Asian Nations (ASEAN), Australia, New Zealand, China, Japan, and South Korea. In fact, since 2014, India has abstained from being a signatory to any preferential or free trade agreements. Other restrictive measures undertaken by the government include stricter foreign direct investment (FDI) rules, a ban on 59 Chinese apps, and the decision to not join the WTO’s plurilateral discussions under the Joint Statement Initiative (JSI) on e-commerce \citep{chacko2021new, chatterjee2023india}. 
+
+\section{Related Literature}
+The existing literature argues that trade and environmental policies are interdependent and driven by lobbying by special interest groups (a subset of domestic industries). The incumbent government, with the motive of being elected to power, announces an extensive array of policies in order to sway voters \citep{fleck1999value}. Special interest groups, whose welfare gets tied to the policies chosen by the incumbent, offer campaign contributions to the incumbent, contingent upon the policies set \citep{grossman2001special, damuri2018afraid, bombardini2020empirical}. The incumbent, then, maximises the political support, which is a weighted sum of pure social welfare and campaign contributions. The political equilibrium reflects optimal policies that are necessary to sway the voters (especially the special interest groups) in favour of the incumbent. Therefore, both trade and environmental policies are endogenously determined. Industries in the import-competing sector (export industry) benefit from an import tariff (an export subsidy) and laxer environmental regulations, given that production of the traded good generates pollution \citep{fleck2017profits, limao2006preferential}.
+
+One of the seminal works attributed to special interest politics and endogenous trade policy is by \citep{grossman1994protection}. In a small open economy with homogeneous labour input and sector-specific inputs, it emphasises the role of organised lobby groups in the determination of trade policy. A section of these input owners lobbies for protection by offering campaign contributions to the incumbent. Accordingly, such groups enjoy protection in terms of tariff or export subsidies. This result is generalised for trading nations that are large open economies in \cite{grossman1995trade}.
+
+The \cite{grossman1994protection} framework has been used in several studies focusing on trade-environment linkages. These include studies by \cite{damania2003trade} and \cite{fredriksson1999political} who examine the role of interest groups in manipulating environmental policies when trade policy is exogenously given. \cite{damania2003trade} throw light on how industry lobbies pressurise the regulator to set laxer environmental regulations. The comparative statics result shows that higher trade protection generates greater production in the import-competing sector, which creates a favourable environment for bribery by domestic industries, resulting in less stringent environmental regulations. Therefore, greater protection is accompanied by laxer environmental regulations in the import-competing sector, which works in favour of the domestic industries. The finding draws support from the analysis by \cite{chen2023regional}, where the degree of trade openness improves environmental quality. However, this relation is altered when both trade and environmental policies are endogenously determined. As an extension of the framework of \cite{damania2003trade}, \cite{mehra2010interaction} shows that an incumbent who cares for the welfare of the general voter may choose a stringent environmental regulation to compensate for the welfare loss from meeting the demands of the industry lobby by choosing higher trade protection. Thus, environmental quality depends on trade-environment policy linkages \citep{schleich2000environmental, barbier2005corruption}. Exploring the political economy of the environmental effects of trade on different stages of production, \cite{shapiro2021environmental} finds empirical support in lobbying by industries for higher protection on outputs and less protection on inputs. Along the production ladder, outputs are associated with downstream industries and are less polluting, while upstream activities entail more polluting intermediate goods sector. As a result, the dirtier goods sector (downstream sector) enjoys an implicit subsidy on account of lobbying by the industry using the intermediate input. This corroborates the argument that producer lobbies favour laxer environmental regulations.
+
+Like industry lobbies, there could be lobbies of environmental activists who influence both trade and environmental policies.\footnote{For example, in the year 1997, aggressive lobbying by environmental pressure groups in Shönau, a small town in Southern Germany, replaced the regional energy monopolist by the environmentalist's own energy supply firm. The primary goal of the environmental activism was to reduce or replace 40 per cent of electricity demand met by nuclear power plants \citep{graichen2001win}.} \cite{fredriksson1999political} and \cite{conconi2003green} examine how the presence of industry, as well as environmental lobbies, alters linkages between trade and environmental policies. While the industry lobby pushes for less stringent environmental regulations, the environmental lobby bargains over stricter regulations to ensure environmental protection \citep{frankel2008global, hagen2021national}. Resultantly, the relation between trade protection and environmental regulations depends on the relative changes in the lobbying efforts of the industry and environmental lobby. The degree of political polarisation is determined by the impact of the level of protection on the output of the import-competing polluting sector \citep{fredriksson1999political}. Under alternative scenarios such as transboundary pollution, environmental lobbies’ incentive to use resources to obtain favourable policies decreases, which leads to lower pollution taxes, as noted by \cite{conconi2003green}. This result is contingent upon the existing trade policy regime. On the other extreme, good governance and sound institutions may rule out the scope for bribery and other forms of corruption driven by interest group politics, resulting in stricter environmental compliance norms when nations trade in pollution-intensive goods \citep{gamso2018environmental}. A contrasting result emerges in \cite{marchiori2017domestic}, where a higher level of corruption amplifies the incentives to join international environmental agreements (IEAs) tailored for environmental protection. Unlike previous studies, the authors tweak the timing of the game and set the first stage as a decision to join an IEA. A highly corrupt regulator’s decision to join the IEA is governed by the expected contributions from producer lobbies and environmental lobbies, to be realised in the last stage. Hence, the emission reduction associated with the decision to join the IEA increases the producer lobbies’ willingness to pay to influence the regulator’s choice.
+
+One of the common links across these existing studies is the assumption that the incumbent government or the legislator’s preferences over social welfare are common knowledge. However, we cannot rule out instances where special interest groups that make monetary transfers to the policymaker in order to swerve economic policies in its favour, have incomplete information about the legislator’s preference over social welfare. Incomplete information gives rise to populist policies and aggravates the populist bias in the policies chosen \citep{acemoglu2013political}. Such a situation typically arises when the policy maker is newly elected and the political pressure groups are unfamiliar with its agent’s preferences. It may also arise in case of a renewed mandate if political and administrative uncertainties loom large. For instance, investors in Angola, Africa were imperilled by the impending elections in 2022 on account of uncertainties in the policies to be adopted by the elected government \citep{im}. Incumbent governments make ambitious pledges in terms of welfare programmes to woo voters. These pledges, however, may not necessarily align with the interests of groups that are largely heterogeneous with conflicting goals. Moreover, it is extremely difficult to make predictions on the incumbent’s policy stance. The announcement of the Farm Bills 2020 in India came as a strong blow to farmers, which caught them off guard and evoked heavy resistance. The farmers’ union in India, Samyukta Kisan Morcha (SKM), vehemently opposed the contentious farm laws, which eventually compelled the government to repeal them in the interest of farmers. The farm laws were considered to engender vulnerabilities of farmers due to the potential price exploitations by large corporate houses. These episodes heighten uncertainties and risks associated with the incumbent’s preferences. Until recently, the federal government of West Bengal, India, which has been ruling for more than a decade and was lauded for ousting the Left Front government after almost 30 years, has been fraught with rampant corruption \citep{it}. The recruitment scam in public institutions in the state throws light on how the incumbent’s preferences over social welfare vis-à-vis political contributions are not common knowledge. While the goodwill of the incumbent government signals its commitment towards announced policies, there exists scope for extracting information rents from interest groups by hiding its true preference type. As a result, unlike the case of complete information, campaign contributions by political action groups serve more than one purpose: (a) to meet the political objectives of interest groups; (b) to induce the regulator to reveal its true type. 
+
+In the specific context of asymmetric information, \cite{montanari2008foreign} develops an explicit principal-agent model where an interest group has incomplete information about the degree of benevolence of the neo-elected government. Results predict that incomplete information aggravates the level of policy distortion as compared to the benchmark scenario of complete information. An important limitation of this study is that it considers a broader measure of the policy variable, rather than probing into the intricate dynamics of trade and environmental policies that are determined through lobbying by interest groups. Moreover, it does not explore the interdependencies in policy choices. The present study attempts to fill these gaps by (a) endogenising both trade and environmental policies; (b) exploring linkages between the two policies; and (c) comparing the outcomes under complete information with that of incomplete information. This study closely aligns with the analysis by \cite{schleich2000environmental}, \cite{conconi2003green}, and \cite{mehra2010interaction} who endogenise both trade and environmental policies. However, they do not consider information asymmetries between the regulator and interest groups.  To the best of our knowledge, this is the first study that examines the role of information asymmetries on equilibrium trade and environmental policies and compares the outcomes with the baseline scenario where the policymaker’s preference over social welfare is common knowledge.
+
+Given this background, the present study provides a theoretical exposition of the channel through which equilibrium trade and environmental policies are determined in a world that is profoundly impacted by scepticism around globalisation and environmental protection. The study models the interaction between semi-benevolent regulators and industry lobbies. It also considers that information is costly and models information asymmetries between the regulator and special interest groups. The study abstracts from modelling the election process.
+
+
+The distinguishing features of this study are as follows:
+
+\begin{enumerate}
+\item Unlike previous studies on the political economy of trade and environmental policies, it relaxes the assumption of complete information on the type of the regulator (in terms of honesty), which is a practical reality in the dynamics of policy determination. In doing so, it extends the model by \cite{schleich2000environmental} by introducing an adverse selection problem in policy determination.
+\item While \cite{montanari2008foreign} highlights the regulator’s problem of choosing a particular policy under imperfect information, this study addresses the pressing issue of the interaction between two policies, namely, trade and environmental policies. Hence, the present study explores the political economy of the trade and environmental nexus under imperfect information.
+
+\end{enumerate}
+
+	
+
+The benchmark model for a common-agency framework under incomplete information suggests that the equilibrium trade policy coincides with that obtained under complete information. This is primarily due to policy targeting where trade policy is used to exploit market power and address the negative externality from foreign production. This result is similar to that of \cite{schleich2000environmental}. The equilibrium environmental policy, measured through an environmental tax, is lower than that of complete information except for the scenario where the incumbent government is purely benevolent. Therefore, political action groups benefit from information asymmetries by paying lower taxes for generating pollution. The incumbent government, on the other hand, enjoys positive information rent regardless of its preference over aggregate social welfare. Therefore, incomplete information about the policymaker’s preferences worsens environmental quality. Equilibrium trade policy, and hence trade flows are unaffected by information asymmetries.
+
+The sequence of the paper is as follows. 
+\hyperlink{section.3}{Section 3} develops the analytical model followed by the key conclusions in \hyperlink{section.4}{Section 4}.
+
+The following section develops the formal analysis.
+
+\section{Model structure} \label{Section 3}
+The world comprises two large open economies, namely, home and foreign. The political and economic structures are assumed to be identical across the nations. However, tastes and preferences, factor endowments and political scenarios may differ. In what follows is an exposition of the structure of the home country. An `*' is appended to each of the notations in the formal model for denoting the foreign counterparts. 
+\subsection{Consumers}
+There are $K$ consumers at home, $k=1, 2, 3,....,K$, who face identical and additively separable preferences which are assumed to be quasi-linear. Each resident $k$ maximises a utility function given as 
+
+   \beq U_k = c_Z+ \Sgm_{i=1}^{n}u_i(c_{X_i})-\xi;
+\label{eq.1}
+\end{equation}
+where $c_Z$  denotes consumption of numeraire good $Z$ whose price is unity in the domestic as well as the foreign market and $c_{X_i}$ is consumption of non-numeraire good $X_i$ ($i=1, 2,...,n$). The function $u_i(.)$ is differentiable, increasing and concave in each of its arguments. The term $\xi$ indicates environmental damage from production of non-numeraire goods, which depends on both domestic and foreign emissions. Emissions, in turn, are increasing in the level of production of the non-numeraire goods.
+
+Environmental damage is given by  
+
+\beq 
+\xi(\mathbf{p,p^*})= \Sgm_{i=1}^{n}[(1-\theta_i)E_i(p_i)+\theta_i{E^*_i}({p^*}_i)];
+\label{eq.2}
+\end{equation}
+where $\mathbf{p}$ and $\mathbf{p^*}$ are vectors of producer prices in the domestic and the foreign country, respectively.  $(1-\theta_i)$ and $\theta_i$ are the relative weights placed on domestic and foreign emissions, $E_i$ and $E^*_i$ of sector $i$, respectively. When pollution is global in nature, $\theta_i=\frac{1}{2}$. For local pollution, $\theta_i=0$. For $0<\tha_i<\frac{1}{2}$, there exists regional environmental problems. 
+
+The damage function obeys standard properties. It affects the utility of a representative consumer adversely through production of non-numeraire goods that generates emissions and has perverse effects on utility.
+
+The domestic producer and consumer prices of the non-numeraire good $i$ are given by $p_i$ and $q_i$, respectively. $\omega_i$ denotes the offshore/world price of the good, which is endogenous. 
+
+Given these prices and income $I$, a consumer maximises his/her utility subject to the budget constraint
+\beq c_Z+\textbf{qc\textsubscript{X}}=I;
+\label{eq.3}
+\end{equation}
+where $\textbf{q}=(q_1\; q_2\; q_3.....q_n)$ and $\textbf{c\textsubscript{X}}=(c_{X_1}\; c_{X_2}\; c_{X_3}......c_{X_n})$ denote the vector of home consumer prices and home consumption, respectively. 
+
+The first-order condition for utility maximisation yields
+\beq q_i=\frac{\partial u_i}{\partial c_{X_i}};
+\label{eq.4}
+\end{equation}
+which gives the demand function $d_i(q_i)$ as the inverse of $\frac{\partial u_i}{\partial c_{X_i}}$. Total demand for good $i$ in the home country is given by $D_i(q_i)=Kd_i(q_i)$ and $\frac{\partial D_i(q_i)}{\partial q_i}=D^i_q<0$.
+
+Net consumer surplus from consumption of  non-numeraire goods is given by
+\beq S(\textbf{q})=\textbf{ju}-\textbf{qd};
+\label{eq.5}
+\end{equation}
+where $\textbf{j}=(1\; 1\; 1....1)$, $\textbf{u}=(u_1\; u_2\; u_3......u_n)'$;  and $\textbf{d}=(d_1(q_1)\; d_2(q_2)\; d_3(q_3).....d_n(q_n))'$. Here, $\textbf{u}$ denotes the vector of gross consumer surplus and $\textbf{d}$ is the vector home demand, respectively. Since, a consumer spends the remaining income on consumption of the numeraire good, the indirect utility function is given as
+\beq V(\textbf{q}, I)=I-\textbf{qd}+\textbf{ju}=I+S(\textbf{q}).
+\label{eq.6}
+\end{equation}
+\subsection{Producers}
+The production technology associated with the numeraire good $Z$ exhibits constant returns to scale (CRS). By appropriate choice of units, the labour-output coefficient is assumed to be unity, i.e., one unit of labour produces one unit of output. Under the assumption of perfect competition, wage rate equals unity in the sector producing the numeraire good. The aggregate supply of labour $l$ is sufficiently large to maintain a positive level of output of good $Z$ in equilibrium. Each of the other $n$ sectors, characterised by perfect competition, uses CRS technology to produce $X_i$ using labour, and sector specific capital. The supply of sector specific capital is inelastic. Labour is assumed to be mobile across sectors and there is no inter-sectoral mobility of  the sector specific input. Production of the non-numeraire goods generates environmental pollution. For simplicity, we assume that there is no pollution abatement and one unit of output translates into one unit of emission.
+
+Given this Ricardo-Viner framework, the owners of the sector specific input derive residual rents from this production sector. For each sector producing the non-numeraire good, Hotelling's lemma ensures that  the slope of the profit function with respect to home producer prices would give the supply function, i.e., 
+\beq X_i(p_i)=\frac{\partial \Pi_i}{\partial p_i}.
+\label{eq.7}
+\end{equation}
+\subsection{Government}
+The government has a set of policies that it can implement, namely, trade policies and environment policies, both of which act as potential tools for redistribution of income. Trade flows of the non-numeraire goods are regulated through trade taxes or subsidies. Similarly, the government may regulate environmental damage from production of these goods with an environmental tax on emissions, which may lead to efficient outcomes relative to command-and-control instruments \citep{baumol1971use, schoonbeek2009environmental}. Hence, price based instruments are employed for regulation of both trade flows and environmental damage. Revenues generated from such policies are distributed to the public in a lump sum fashion. 
+
+While trade policies drive a wedge between domestic prices and international prices, environmental policies result in a deviation between domestic consumer prices and domestic producer prices. Assuming a specific tariff, $t_i$ and an environmental tax, $\tau_i$, domestic producer price and consumer price are, respectively, given by
+\beq p_i=\omega_i+t_i-\tau_i;
+\label{eq.8}
+\end{equation}
+and
+\beq q_i=\omega_i+t_i
+\label{eq.9}
+\end{equation}
+
+
+where $t_i$ is greater than zero in case of an import tariff or an export subsidy and less than zero for an import subsidy or an export tax. $\tau_i$ is positive when an environmental tax is in place and negative in case of an environmental subsidy.
+
+Per capita government revenue generated from trade policy is given as
+\beq r(\textbf{t},\boldsymbol{\omega}; \boldsymbol{\tau} )=\frac{1}{K}\Sgm^n_{i=1}t_iM_i(p_i, q_i);
+\label{eq.10}
+\end{equation}
+where $M_i=D_i(q_i)-X_i(p_i)$ denotes imports.
+
+$\mathbf{t}=(t_1\; t_2\; t_3......t_n)$, $\boldsymbol{\omega}=(\omega_1\; \omega_2\; \omega_3......\omega_n)$ and $\boldsymbol{\tau}=(\tau_1 \tau_2....\tau_n)$ denote the trade policy vector, the international price vector and the environmental tax vector, respectively. 
+
+Similarly, per capita revenue from environmental tax  is given as
+\beq  e(\boldsymbol{\tau},\boldsymbol{\omega}; \boldsymbol{t} )=\frac{1}{K}\Sgm^n_{i=1}\tau_iX_i(p_i);
+\label{eq.11}
+\end{equation}
+where $\tau_i$ is the environmental tax imposed on the production externality in sector $i$ for one unit of production of good $X_i$.
+
+\subsection{Complete Information}
+
+\subsubsection{The political structure}
+The aspect of politics in the model of trade and environmental policy determination is driven by the production process in each sector. Immobility and indivisibility of certain sector specific inputs ensure that their owners have direct claims in the rent accruing to that sector. Returns to the factors of production in sector $i$ are directly linked to the price of $X_i$  prevailing at home. Since advalorem trade and environmental taxes or subsidies would have a direct impact on the domestic prices of goods, and the associated rents emerging there, stakes of the owners of specific inputs get tied to both trade and environmental policies. The owners of specific inputs, also being consumers, have their welfare attached to all policies that affect domestic prices. 
+
+Trade policies which drive up domestic prices have a favourable impact on the welfare of owners of the specific input. On the other hand, environmental taxes disincentivise production by reduction in domestic producer prices. Consequently, a subset of such groups may jointly pursue their common interest to the incumbent government. The inherent assumption made here is that members of such groups overcome the free rider problem. Further, the set of organised industries is assumed to be exogenously given. These groups, referred to as lobbies, finance campaign funding for the incumbent government in exchange of policies (trade and environmental ones) set in their favour. The incumbent, on the other hand, aims to maximise the probability of getting re-elected. Higher welfare generated by policies set by the incumbent would increase the chance of being re-elected. However, there are general voters including consumers, workers and unorganised specific factor owners who fail to make campaign contributions, can by no means influence the incumbent. As a result, the incumbent government weighs both campaign contributions and pure social welfare while choosing policies. 
+
+The lobby in industry $i$ offers a contribution schedule $C(\boldsymbol{t, \tau; \;t^*, \tau^*})$ that maximises its joint welfare given as
+\beq v_i=W_i(\boldsymbol{t, \tau; \;t^*, \tau^*})-C_i(\boldsymbol{t , \tau;\;t^*, \tau^*});
+\label{eq.12}
+\end{equation}
+where 
+\beq W_i(\boldsymbol{t, \tau; \;t^*, \tau^*})\equiv l_i+\Pi_i(p_i)+\alpha_iK\big[S(\boldsymbol{t, \tau})+ r(\boldsymbol{t, \tau})+e(\boldsymbol{t, \tau})-\xi(\boldsymbol{t, \tau})\big].
+\label{eq.13}
+\end{equation}
+Welfare (gross of contributions) of lobby in sector $i$ is a sum of labour income of the factor owners, profits/rents earned, consumer surplus from consumption of non-numeraire goods and transfers from the government. These transfers include revenues generated from trade policy and environmental regulations. $\alpha_i$ refers to the proportion of the population that owns the specific input used in sector $i$. 
+
+The incumbent government is politically motivated and, hence, values campaign contributions. However, he/she also cares for the general voter whose voting preference in future would depend on the welfare generated in the present. If the general voter is content with the policies chosen, the probability of the incumbent getting re-elected rises. Resultantly, the incumbent maximises a political support function given as
+\beq G=\Sgm_{i \in L}C_i(\boldsymbol{t , \tau;\;t^*, \tau^*})+aW(\boldsymbol{t , \tau;\;t^*, \tau^*}); \; \; \; a\geq0;
+\label{eq.14}
+\end{equation}
+where $L$ denotes the set of organised sectors that makes campaign contributions to the government and
+\beq W(\boldsymbol{t , \tau;\;t^*, \tau^*})\equiv l+\Sgm^n_{i=1}\Pi_i(p_i)+K\big[S(\boldsymbol{t , \tau})+r(\boldsymbol{t , \tau})+e(\boldsymbol{t , \tau})-\xi(\boldsymbol{t , \tau})\big].
+\label{eq.15}
+\end{equation}
+Here, $l=\Sgm^n_{i=1}l_i$ denotes total labour income (recall that the wage rate is normalised to unity) and $a$ is the weight placed to pure social welfare. 
+
+Analogously, similar expressions can be derived for the foreign country. The most interesting aspect of the model is the interdependence in trade and environmental policies between the two nations. Since both trading partners are large open economies, any change in domestic prices of traded goods would have a significant impact on the world prices. Thus, the present model internalises these terms of trade effects. 
+
+The international trade equilibrium is given as
+\beq M_i(t_i,\tau_i, \omega_i)+M^*_i(t^*_i, \tau^*_i, \omega_i)=0\; \; \; \forall\; i;
+\label{eq.16}
+\end{equation}
+where $M_i(p_i, q_i)=D_i(q_i)-X_i(p_i)$ and  $M^*_i(p^*_i, q^*_i)=D^*_i(q^*_i)-X^*_i(p^*_i)$ denote net imports of good $i$ by the home and the foreign country, respectively. 
+The world market equilibrium for any good $i$ is reached when exports by one country equal imports by the other. The market clearing international price of the good is obtained thereof and is denoted by 
+\begin{equation*}
+ \omega_i^o=\omega(t_i, \tau_i, t^*_i, \tau^*_i)\; \; \; \forall\; i.
+\label{pf}
+\end{equation*}
+At this price, export supply of good $i$ equals import demand. 
+
+\subsection{Stages of the game}
+The game takes place in three stages. In the first stage, a non-cooperative menu auction takes place among political action groups or lobbies in each country, i.e., they choose contribution schedules contingent upon an array of policy outcomes that maximise their welfare. Each lobby acts simultaneously and non-cooperatively, taking the contribution schedules of all other lobbies at home and in the foreign country as given. Faced with the contribution schedules of the set of organised industries, the government sets policies in the second stage. Neither the lobbies nor the government renege on their commitments. Observing the set of policies announced, lobbies make contribution to the government. In the final stage, labour and world markets clear and production and consumption take place.
+
+\subsection{Non-cooperative equilibrium}
+
+Following \cite{grossman1995trade}, the Nash equilibrium for a policy vector, $\boldsymbol{T=(t, \tau)}$ at home and $\boldsymbol{T^*=(t^*, \tau^*)}$ in the foreign country can be defined as follows:
+ \vsp \NI{\bf Proposition 1}: {\em For any arbitrary policy vector $\boldsymbol{T^*}$ of the foreign country, $\boldsymbol{T^0}$  and $\{C^0_i\}_{i \in L}$ are the equilibrium responses in policy $\boldsymbol{T}$ and contribution schedules contingent upon policy $\boldsymbol{T}$ if 
+ 
+(a) $\boldsymbol{T^0}=\underset{\boldsymbol{T}}\arg\max\Sgm_{ i \in L} C^0_i(\boldsymbol{T}; \boldsymbol{T^*})+aW(\boldsymbol{T}, \boldsymbol{T^*})$, and
+
+(b) there does not exist any feasible contribution function $C_i(\boldsymbol{T}; \boldsymbol{T^*})$ and a policy vector $\boldsymbol{T^i}$ for every organised interest group $i \in L$  such that 
+
+\hspace{5mm} (i) $\boldsymbol{T^i}=\underset{\boldsymbol{T}}\arg\max C_i(\boldsymbol{T};\boldsymbol{T^*}) +\Sgm_{j\neq i,j \in L} C^0_j(\boldsymbol{T};\boldsymbol{T^*})+aW(\boldsymbol{T},\boldsymbol{T^*})$, and
+
+\hspace{5mm} (ii) $W_i(\boldsymbol{T^i},\boldsymbol{T^*})-C_i(\boldsymbol{T^i};\boldsymbol{T^*})> W_i(\boldsymbol{T^0},\boldsymbol{T^*})-C_i^0(\boldsymbol{T^0};\boldsymbol{T^*})$}. 
+
+
+While (a) shows that the policy vector chosen by the government maximises its objective function, (b) states that any lobby group $i$ is unable to raise its welfare by unilaterally deviating and revising its contribution schedule from $C^0_i(\boldsymbol{T^0};\boldsymbol{T^*})$, given the contribution schedules of all other groups. Taken together, (a) and (b) imply
+\beq \boldsymbol{T^0}=\underset{\boldsymbol{T}}\arg\max W_i(\boldsymbol{T^0},\boldsymbol{T^*})- C^0_i(\boldsymbol{T^0};\boldsymbol{T^*}) +\Sgm_{j\neq i,j \in L} C^0_j(\boldsymbol{T^0};\boldsymbol{T^*})+aW(\boldsymbol{T^0},\boldsymbol{T^*}) \; \forall\; i \in L.
+\label{eq.17}
+\end{equation}
+
+Broadly speaking, an equilibrium response by the home government to any arbitrary policy chosen by the foreign government should maximise the joint welfare of each lobby as well as the objective function of the government, assuming that the contribution schedules of all other lobbies are given. The same holds true for the foreign country. 
+
+Assuming that the contribution schedules as well as the pure social welfare functions are differentiable around the point of equilibrium, we have the following first-order conditions
+\beq \nabla_{\boldsymbol{T}} W_i(\boldsymbol{T^0},\boldsymbol{T^*})- \nabla_{\boldsymbol{T}}C^0_i(\boldsymbol{T^0};\boldsymbol{T^*}) +\Sgm_{j\neq i,j \in L} \nabla_{\boldsymbol{T}}C^0_j(\boldsymbol{T^0};\boldsymbol{T^*})+a\nabla_{\boldsymbol{T}}W(\boldsymbol{T^0},\boldsymbol{T^*})=0 \; \forall\; i \in L;
+\label{eq.18}
+\end{equation}
+and
+\beq \Sgm_{j\neq i,j \in L}\nabla_{\boldsymbol{T}} C^0_j(\boldsymbol{T^0}; \boldsymbol{T^*})+a\nabla_{\boldsymbol{T}}W(\boldsymbol{T^0}, \boldsymbol{T^*})=0.
+\label{eq.19}
+\end{equation}
+Using (\ref{eq.19}) in (\ref{eq.18}), we have
+\beq  \nabla_{\boldsymbol{T}}C^0_i(\boldsymbol{T^0};\boldsymbol{T^*})=\nabla_{\boldsymbol{T}} W_i(\boldsymbol{T^0},\boldsymbol{T^*})\; \forall\;i\in L.
+\label{eq.20}
+\end{equation}
+
+Expression (\ref{eq.20}) shows that each lobby group sets its contribution schedule in such a manner that a marginal change in campaign contributions (or marginal cost for it) due to a change in home policy for any given foreign policy equals the change in gross welfare of the lobby due to the policy change, which is akin to the arbitrage condition for each lobby. This has been referred to as the local truthfulness property of equilibrium contribution schedules \citep{grossman1994protection}.
+
+Summing (\ref{eq.20}) over all $i$ and using (\ref{eq.19}), we get
+\beq \Sgm_{i \in L}\nabla_{\boldsymbol{T}}W_i(\boldsymbol{T^0},\boldsymbol{T^*})+a\nabla_{\boldsymbol{T}}W(\boldsymbol{T^0},\boldsymbol{T^*})=0\; \forall\;i\in L.
+\label{eq.21}
+\end{equation}
+In case of the foreign country, we have
+\beq \Sgm_{i \in L^*}\nabla_{\boldsymbol{T^*}}W^*_i(\boldsymbol{T^*}^0, \boldsymbol{T})+a^*\nabla_{\boldsymbol{T^*}}W^*(\boldsymbol{T^*}^0, \boldsymbol{T})=0\; \forall\;i\in L^*.
+\label{eq.22}
+\end{equation}
+
+Conditions (\ref{eq.20}) and (\ref{eq.21}) give us the equilibrium policy responses $\boldsymbol{T^0}$ and $\boldsymbol{T^*}^0$, and hence, $\{{C^0_i}_{i \in L}\}$ and $\{{{C^*}^0_i}_{i \in L^*}\}$
+such that $\{{C^0_i}_{i \in L}, \boldsymbol{ T^0}\}$ is the equilibrium response to $\boldsymbol {T^*}^0$ and $\{{{C^*}^0_i}_{i \in L^*}, \boldsymbol {T^*}^0\}$ is the equilibrium response to $\boldsymbol{ T^0}$.
+
+Now, let us solve for the Nash equilibrium for trade and environmental policies in sector $i$.\footnote{For simplifying notations, we drop subscript i.} 
+
+The best response functions for trade and environmental policies for the home country are given by
+\beq
+t=-\frac{X_p}{Kd_q-X_p}\tau-\frac{I_L-\alpha_L}{a+\alpha_L}\frac{X}{Kd_q-X_p}+\frac{M}{Kd_q-X_p}\frac{\phi}{1+\phi}+\frac{K}{Kd_q-X_p}\bigg\{(1-\theta)E_XX_p+\theta E^*_{X^*}X^*_{p^*}\frac{\phi}{1+\phi}\bigg\};
+\label{eq.23}
+\end{equation}
+and 
+\beq
+\tau=-\frac{Kd_{q}\sigma- X_{p}(\sigma-1)}{X_p(\sigma-1)}t-\frac{I_L-\alpha_L}{a+\alpha_L}\frac{X}{X_p}+\frac{M}{X_p}\frac{\sigma}{\sigma-1}+\frac{K}{X_p}\bigg\{(1-\theta)E_XX_p+\theta E^*_{X^*}X^*_{p^*}\frac{\sigma}{1-\sigma}\bigg\};
+\label{eq.24}
+\end{equation}
+where 
+\begin{equation*}
+\phi=\frac{\partial \omega}{\partial t}; \;\;\sigma=\frac{\partial \omega}{\partial \tau}.
+\end{equation*}
+
+
+Solving for the Nash equilibrium trade and environmental policies in case of complete information [see detailed proof in \hyperref[Appendix A]{Appendix A}], we get 
+\beq
+t^o=\frac{1}{\eta^*}-\frac{K\theta {E^*_{X^*}}{X^*_{p^*}}}{{K^*}{d^*_{q^*}}-{X^*_{p^*}}};
+\label{eq.25}
+\end{equation}
+and
+\beq \tau^o=-\frac{I_L-\alpha_L}{a+\alpha_L}\frac{X}{X_p}+\frac{K}{X_p}(1-\theta)E_XX_p;
+\label{eq.26}
+\end{equation}
+where 
+$I_L=
+    \begin{cases}
+      0, & \text{if the sector is unorganised} \\
+      1, & \text{otherwise};
+    \end{cases}$
+    
+    
+and $\alpha_L=\Sgm_{i \in L}\alpha_i$ denotes the fraction of voters who are members of a lobby group. $\eta^* \equiv \frac{{K^*}{d^*_{q^*}}-{X^*_{p^*}}}{K^*d^*-X^*}$ is the proportional rate of change in foreign imports demand or export supply due to changes in foreign consumer prices and producer prices.
+ $X_p\equiv\frac{\partial X}{\partial p}$ and ${X^*_{p^*}}\equiv\frac{\partial X^*}{\partial p^*}$capture the price sensitivity of domestic supply and foreign supply, respectively. 
+
+Without loss of generality, if the home country is an importer, equilibrium import tariff is inversely related to the proportional rate of change in foreign export supply. This term also relates to the elasticity of foreign export supply. Import tariff is higher when the proportional rate of change of foreign export supply is lower. Since an import tariff raises the domestic price of a good relative to the international price, a less elastic foreign export supply is relatively less sensitive to the lower international price. Import tariff also depends on the change in foreign production and hence, emissions. Higher levels of global pollution induces domestic governments to raise protection, which lowers foreign production owing to a fall in the international price. Thus, higher levels of import tariff corrects for the negative externality generated by production abroad. This is given by expression (\ref{eq.25}). 
+
+Equilibrium pollution tax, given by expression (\ref{eq.26}) comprises two components, namely, effects of political support and effects of environmental damage. Organised sectors enjoy an environmental subsidy by peddling political support to the incumbent (given by the first term on the right-hand side of (\ref{eq.26})). The incumbent, however, places weight to general welfare of voters and hence taxes domestic production that reflects total marginal damage (given by the first term on the right-hand side of (\ref{eq.26})). These results mirror the ones obtained by \cite{schleich2000environmental} and arrive at the following proposition:
+
+ \vsp \NI{\bf Proposition 2}: {\em The government uses trade policy to exploit the international market power and address the negative externality generated by foreign production. Environmental policies cater to the demand of industry lobbies in exchange of political support and address the negative externality generated by domestic production. }
+
+In the next section, we introduce information asymmetry between the incumbent and lobbies with respect to the benevolence parameter. 
+
+
+\subsection{Asymmetric Information}
+In this section, we consider a situation where political action groups cannot observe the preference of the incumbent government over aggregate social welfare, i.e., the lobby groups do not know precisely how politically inclined the incumbent government is. Such information asymmetries typically arise when the incumbent is newly elected. With its public welfare preferences being private information, the incumbent has an incentive to extract information rents from the lobbies while maximising political welfare. Lobbies, on the other hand, have direct stakes in the public policy (import tariffs/export subsidies/environmental tax or subsidy) which goes to determine domestic prices and hence rewards to the specific inputs. Unaware of the relative weight attached to aggregate social welfare (benevolence) by the incumbent, lobbies should design offers for campaign funds in such a manner that they ensure truthful revelation of preference by the incumbent. This scenario encapsulates a simple principal-agent problem, where the incumbent government is an agent characterised by hidden type owing to the exclusive private information, and lobbies are principals who find it difficult to comprehend the agent's preference towards social welfare relative before making campaign contributions. Therefore, it is an adverse selection problem. Notwithstanding the hidden information, lobbies are acquainted with the probability distribution of the type of the incumbent government (in terms of the degree of benevolence). Thus, the probability distribution of the parameter denoting the weight on social welfare is common knowledge which enables them to independently design some incentive schemes or contract for the agent (here the incumbent) and manipulate its behaviour to set trade and environmental policies in a manner consistent with their preferences. The optimal contract design must satisfy two constraints, namely, individual rationality and incentive compatibility. Individual rationality represents the participation constraint for the incumbent government which ensures that it receives at least the reservation utility, i.e., the utility if it did not receive any contribution. In contrast, incentive compatibility ensures that the incumbent government always prefers a contract designed for its true type among the menu of contribution schedules.
+
+
+
+\subsubsection{A formal analysis}
+
+To begin with, we assume that there are $n+1$ perfectly competitive sectors in each country, one being the clean numeraire sector and $n$ polluting non-numeraire sectors that produce traded goods. 
+
+\subsubsection*{Principal-agent problem}
+Producers in the non-numeraire sector are owners of specific factors and see their income tied to both trade and environmental policies since both the policies directly affect the domestic price of the good. The politically motivated government with a preference type $a$ maximises the following political welfare function 
+\beq 
+G(T(a))=\Sgm^n_{i=1}C_i(T(a))+aW(T(a));
+\label{eq.27}
+\end{equation}
+where $T(a)=(t(a), \tau(a))$ denotes the policy vector.
+
+This is exactly similar to expression (\ref{eq.14}).
+
+The pure social welfare function is assumed to be well-behaved and exhibits certain characteristics: it is non-increasing  equilibrium trade policy that is distortionary in nature, such as trade barriers and export incentives. On the contrary, it is non-decreasing in environmental tax. A rise in environmental tax improves environmental quality by restricting economic activities that are pollution intensive, and thereby improves social welfare. Therefore, 
+\beq
+\frac{\partial W(t(a))}{\partial t(a)}\leq 0;
+\label{eq.28}
+\end{equation}
+and
+\beq
+\frac{\partial W(\tau(a))}{\partial \tau(a)}\geq 0.
+\label{eq.29}
+\end{equation}
+Further,
+\begin{equation*}
+\frac{\partial^2 W(t(a))}{\partial t(a)^2}> 0
+\end{equation*}
+and
+\begin{equation*}
+\frac{\partial^2 W(\tau(a))}{\partial \tau(a)^2}< 0.
+.\end{equation*}
+Unlike the incumbent government (agent) who has private information about the \textit {benevolence} parameter, $a$ of its payoff function, lobbies (principal) do not possess any such information. Lobbies, however, have a prior knowledge about the distribution of $a$, which is drawn from $\Upsilon=[0, a^M] \subset \mathbb{R}$ with a cumulative distribution function $F(a)$ and a density function $f(a)>0$ on $[0, a^M]$, where $a^M$ denotes the strictly positive upper bound of the support of the random variable $a$. Further, the distribution of $a$ is common knowledge and both parties are risk-neutral.
+
+The utility function of the lobby is given by
+\beq
+L(T(a))=V(T(a))-C(T(a));
+\label{eq.30}
+\end{equation}
+where
+\beq
+V(T(a))\equiv l+\Pi(T(a))+\alpha K[S(\textbf{T(a)})+r(\textbf{T(a)})+e(\textbf{T(a)})-\xi(\textbf{T(a)})];
+\label{eq.31}
+\end{equation}
+and $\textbf{T(a)}$ is a policy vector for $n$ sectors.
+
+Here, lobbies enjoy only a fraction of the surplus from consumption of non-numeraire goods and government transfers comprising tariff revenue and pollution tax revenue net of environmental damage redistributed in a lumpsum fashion.
+The incumbent government has to announce its type before campaign funds are offered by the lobby. Like rational economic agents, the government tries to extract positive information rent by understating the parameter $a$. Therefore, any incumbent who is less politically inclined mimic a type who is relatively more politically inclined. This ensures more contributions from political action groups. In order that the incumbent participates in the contract and reveals its true preference, the optimal contract design that would maximise the lobby's expected payoff must satisfy the individual rationality constraint and the incentive compatibility constraint of each type.
+
+Let the optimal contract be given by
+\beq
+\Psi(a)=\{T^{**}(a),C(T^{**}(a))\}.
+\label{eq.32}
+\end{equation}
+
+\subsubsection{Stages of the game}
+The principal-agent game takes places in three stages. In the first stage, lobbies offer an incentive scheme that maps each possible value of the preference parameter, $a$, to trade and environmental policies, and hence, monetary transfers for electoral campaign. Following this, the incumbent announces its type and accepts the contract. In the second stage, the incumbent chooses the optimal trade and environmental policy. The incumbent does not renege but stays committed to the policy that he/she announces. In the last stage, consumption and production take place and world commodity and individual country labour markets clear.
+
+\subsubsection{Equilibrium under asymmetric information}
+In order to achieve the subgame perfect Bayesian Nash equilibrium, the incentive scheme must meet the participation constraint and be Bayesian incentive compatible (BIC). 
+
+The participation constraint is given by
+\beq
+G(T(a)) \geq G_0(T(a));
+\label{eq.33}
+\end{equation}
+where
+\beq
+%\newcommand\barbelow[1]{\stackunder[1.2pt]{$#1$}{\rule{.8ex}{.075ex}}}
+G_0(T(a))=aW(T(a));
+\label{eq.34}
+\end{equation}
+which implies that the the incentive scheme must guarantee at least the reservation utility, $G_0$ to the incumbent, i.e., the utility it would receive in case it did not accept the contract and hence earn zero contribution. 
+
+The BIC constraint ensures that an incumbent would always prefer a contract designed for its true type. The direct revelation mechanisms $(T(\hat{a}),C(\hat{a}))$ being truthful, we have
+\beq
+aW(T(a))+C(a) \geq aW(T(\hat{a}))+C(T(\hat{a})); \; \; \text{for any}\; (a, \hat{a}) \in \Upsilon^2;
+\label{eq.35}
+\end{equation}
+Condition (\ref{eq.35}) implies
+\beq
+aW(T(a))+C(T(a)) \geq aW(T(a'))+C(T(a')); 
+\label{eq.36}
+\end{equation}
+and
+\beq
+a'W(T(a'))+C(T(a')) \geq a'W(T(a))+C(T(a)); 
+\label{eq.37}
+\end{equation}
+for any pair $(a,a') \in \Upsilon^2$.
+
+Adding expressions (\ref{eq.36}) and (\ref{eq.37}), we obtain
+\begin{equation*}
+aW(T(a))+a'W(T(a')) \geq aW(T(a'))+a'W(T(a)); 
+\end{equation*}
+which can be simplified as
+\beq
+(a-a')[W(T(a))-W(T(a'))] \geq 0
+\label{eq.38}
+\end{equation}
+Expression (\ref{eq.38}) shows incentive compatibility requires that the social welfare function $W(T(a))$ must be non-decreasing in $a$, i.e.,
+\beq 
+\frac{\partial W(a)}{\partial T(a)}.\frac{\partial T(a)}{\partial a} \geq 0.
+\label{eq.39}
+\end{equation}
+Using the result from (\ref{eq.28}), (\ref{eq.38}) would imply that
+\beq 
+\frac{\partial t(a)}{\partial a} \leq 0;
+\label{eq.40}
+\end{equation}
+i.e., $t(a)$ must be non-increasing. 
+
+A rise in parameter $a$ indicates a greater weight assigned to aggregate social welfare relative to campaign contributions. This would imply a lower level of trade protection to the organised import competing/exportable sector.
+
+Similarly, using (\ref{eq.29}) and (\ref{eq.38}), we get
+
+\beq 
+\frac{\partial \tau(a)}{\partial a} \geq 0;
+\label{eq.41}
+\end{equation}
+i.e., $\tau(a)$ must be non-degreasing.
+
+If the incumbent places more weight to social welfare relative to political contributions, environmental policy becomes more stringent.
+Conditions (\ref{eq.40}) and (\ref{eq.41}) show that $T(a)$ is differentiable almost everywhere.
+
+
+Now, suppose the incumbent of type $a$ announces $\hat{a}$. The utility function is given by
+\beq
+G(T(a,\hat{a}))=aW(T(\hat{a}))+C(T(\hat{a}));
+\label{eq.42}
+\end{equation}
+where
+\begin{equation}
+G^{TR}(T(a))\equiv G(T(a,a));
+\label{eq.43}
+\end{equation}
+implies truthful revelation (TR) by the incumbent of type $a$, i.e., $a=\hat{a}$.
+The first-order condition for optimal response $\hat{a}$ announced by incumbent of type $a$ is given by
+\beq
+\dot{G(T(a))}=a\frac{\partial W(T(\hat{a}))}{\partial T(\hat{a})}\dot{T}+\frac{\partial C(T(\hat{a}))}{\partial T(\hat{a})}\dot{T}=0;
+\label{eq.44}
+\end{equation}
+where, for any variable $Z$
+\begin{equation*}
+\dot{Z}=\frac{\partial Z}{\partial a}.
+\end{equation*}
+Since the incentive compatibility constraint implies that truth telling is in the best interest for the principal, the first-order condition (\ref{eq.44}) must hold for all values of $a$. Differentiating the utility function of the incumbent in case of truth revelation, we get
+\beq
+\dot{G(T(a))}=W(T(a))+a\frac{\partial W(T(a))}{\partial T(a)}\dot{T}+\frac{\partial CT((a))}{\partial T(a)}\dot{T}=0.
+\label{eq.45}
+\end{equation}
+Using condition (\ref{eq.44}) for all values of $a$ in condition (\ref{eq.45}), we obtain
+\beq
+\dot{G(T(a))}=W(T(a))>0.
+\label{eq.46}
+\end{equation}
+The above results can be summarised in the next proposition.
+\vsp \NI {\bf Proposition 3}: {\em For $a \in [0,a^M]$, a pair of differentiable functions $T(\tilde{a})$ and $G(T(\tilde{a}))$ is incentive compatible if and only if 
+\begin{equation*}
+\dot{t}(a) \leq 0;
+\end{equation*}
+\begin{equation*}
+\dot{\tau}(a) \geq 0;
+\end{equation*}
+\begin{equation*}
+\dot{G(T(a))}=W(T(a)).
+\end{equation*}}
+In what follows is the exercise of expected utility maximisation by the lobby subject to the individual rationality constraint and the incentive compatibility constraint. The lobby's problem can be stated formally as
+\begin{equation}
+\underset{\{T(a), C(T(a))\}}{Max}   \mathbb{E}[V(T(a))-C(T(a))]
+\label{eq.47}
+\end{equation}
+subject to
+\begin{equation*}
+\dot{t}(a) \leq 0;
+\end{equation*}
+\begin{equation*}
+\dot{\tau}(a) \geq 0;
+\end{equation*}
+\begin{equation*}
+\dot{G(T(a))}=W(T(a));
+\end{equation*}
+and
+\begin{equation*}
+G(T(a)) \geq G_0(T(a)).
+\end{equation*}
+
+The optimisation problem in (\ref{eq.47}) can be restated by replacing the contribution schedule using the payoff function of the incumbent in expression (\ref{eq.27}). This enables us to express the lobby i's objective function in terms of the trade and environmental policy, contributions of $(L-1)$ lobbies and the incumbent's information rent. 
+
+From (\ref{eq.27}), we get
+\begin{equation}
+C(t(a),\tau(a))=G(t(a),\tau(a)))-\Sgm_{j\neq i,j \in L} C_j(t(a),\tau(a))-aW(T(a)).
+\label{eq.48}
+\end{equation}
+
+Using expressions (\ref{eq.31}) and (\ref{eq.48}) in the objective function of the optimisation problem (\ref{eq.47}) give us
+\begin{equation}
+\begin{split}
+\underset{\{T(a),G(T(a))\}}{Max}   \bigintsss_0^{a^M}\Big[l+\Pi_i(T(a))+\alpha K\{S(\mathbf{T(a)})+r(\mathbf{T(a)})+e(\mathbf{T(a)})-\xi(\mathbf{T(a)})\}+aW(T(a))\\+\Sgm_{j\neq i,j \in L} C_j(T(a))-G(T(a))\Big]f(a)da
+\end{split}
+\label{eq.49}
+\end{equation}
+subject to
+\begin{equation*}
+\dot{t}(a) \leq 0;
+\end{equation*}
+\begin{equation*}
+\dot{\tau}(a) \geq 0;
+\end{equation*}
+\begin{equation*}
+\dot{G(T(a))}=W(T(a));
+\end{equation*}
+and
+\begin{equation*}
+G(T(a)) \geq G_0(T(a)).
+\end{equation*}
+
+
+
+Solving for $t(a)$ and $\tau(a)$ yields
+\beq
+t^I=\frac{1}{\eta^*}-\frac{K\theta {E^*_{X^*}}{X^*_{p^*}}}{{K^*}{d^*_{q^*}}-{X^*_{p^*}}};
+\label{eq.50}
+\end{equation}
+and
+\beq \tau^I=-\frac{\psi-\alpha}{a+\alpha-\frac{1-F(a)}{f(a)}}\frac{X}{X_p}+K(1-\theta)E_X;
+\label{eq.51}
+\end{equation}
+where $\psi$ is an indicator variable that takes a value $1$ if the sector is organised, and $0$ otherwise.
+
+The optimal trade policy coincides with the result obtained under complete information (given by (\ref{eq.50})). The environmental policy (given by (\ref{eq.51})), in contrast, has an additional term in the denominator of the first term on the right-hand side, i.e., $\bigg\{-\frac{1-F(a)}{f(a)}\bigg\}$. This term  exhibits a distortion owing to asymmetric information over the benevolence parameter $a$, assuming that the monotone hazard rate property, $\frac{\partial }{\partial a}\bigg\{\frac{1-F(a)}{f(a)}\bigg\}<0$ holds [see detailed proof in \hyperref[Appendix B]{Appendix B}]. 
+
+Now, the ratio
+\begin{equation}
+\frac{1-F(a)}{f(a)}=\frac{1-F(\Upsilon\leq a)}{f(a)}=\frac{F(\Upsilon>a)}{f(a)};
+\label{eq.52}
+\end{equation}
+gives the probability of coming across a more honest politician, conditional upon having found a politician with a certain degree of preference parameter, say, $a$. Therefore, the monotone hazard rate property states that this conditional probability is decreasing as the politician becomes more honest.
+
+Expression (\ref{eq.50}) shows that the equilibrium trade policy is invariant of the distribution of benevolence parameter $a$. The incumbent chooses an environmental policy to cater to the demands of political action groups (expression (\ref{eq.51})). This is in sharp contrast to the results in \cite{grossman1994protection, grossman1995trade}. Equilibrium environmental tax at home depends not only on $a$ but also the distribution of $a$. In comparison to the equilibrium environmental policy under complete information, there seems to be an downward bias for all values of $a<a^M$. For $a=a^M$, the solution coincides with that of complete information, otherwise, there is positive information rent accruing to the policy maker irrespective of their preference over aggregate social welfare. Industry lobbies have to give up a positive information rent to the policy maker in order to induce truth-telling. The optimal contract ensures that contributions are lower for higher values of the benevolence parameter. Consequently, equilibrium environmental tax is lower for all values of the benevolence parameter except the case when  $a=a^M$.
+
+\vsp \NI {\bf Proposition 4}: {\em Under incomplete information:\\ (a) the optimal trade policy coincides with that of complete information. \\
+(b) the optimal environmental tax is lower than that of complete information.}
+
+Unlike the one-shot principal-agent game, there are possibilities of repeated interaction between lobbies and the policy maker. In case of repeated interactions, lobbies may offer a high powered incentive scheme to the regulator, given that they observe their true preference in the first interaction. This is known as the ratchet effect and it would add to the complexities of the incentive scheme. Such an analysis could be an immediate extension of the above model.
+
+\section{Conclusions}\label{Section 4}
+
+Information on the incumbent government's preferences over general welfare of voters may be costly. Ambitious pledges by political parties to woo voters may not necessarily translate into policies as promised. Policy stances would typically depend upon a host of factors including strength of the opposition, citizens' activism, stability of the government, institutions, change of regimes and ideologies. As a result, interest groups need to design incentive schemes to swerve policies that cater to their interests. 
+
+The present study shows that incomplete information escalates distortion in environmental policies. In fact, information asymmetries work in favour of both the incumbent government and special interest groups. On the one hand, incumbent governments enjoy positive information rents by hiding their preferences and industry lobbies pay lower environmental taxes. The equilibrium environmental policy, however, mirrors the one obtained under complete information only for the upper bound of the probability distribution of the preference parameter (i.e., the politician is least corrupt). The optimal contract ensures that a highly corrupt policy maker chooses an equilibrium environmental tax that is lower than the one obtained in the complete information model. In addition to political considerations of special interest groups, the equilibrium environmental policy also corrects for the negative externality from domestic production.
+
+The equilibrium trade policy is invariant of information asymmetries. The incumbent government uses trade policy to exploit world market power and to address the negative production externality from foreign production. 
+
+The present analysis can be extended by incorporating repeated interactions between special interest groups and the incumbent government. This would lead to the ratcheting problem.
+
+In sum, the present analysis provides some telling insights on the aspect of trade and environment linkages in the presence of special interest politics and information asymmetries. 
+
+
+\theendnotes
+
+
+\newpage
+%\section{References}
+\bibliographystyle{apalike}
+\bibliography{Paper1}
+
+%\newpage
+%\section*{Appendix A}\label{app:IGP}
+%\renewcommand{\theequation}{a\arabic{equation}}
+%\setcounter{equation}{0}
+
+
+
+
+\newpage
+\appendix
+\section*{Appendix A: Complete Information}\label{Appendix A}
+
+\subsection*{Equilibrium trade and environmental policy}
+
+\textit{Proof:}
+
+Responses in domestic producer price and consumer price to domestic import tariff and domestic environmental tax are given by
+\begin{equation*}\tag{A1}
+p_t=\frac{\partial \omega}{\partial t}+1;
+\label{eq.A1}
+\end{equation*}
+\begin{equation*}\tag{A2}
+q_t=\frac{\partial \omega}{\partial t}+1;
+\label{eq.A2}
+\end{equation*}
+\begin{equation*}\tag{A3}
+p_\tau=\frac{\partial \omega}{\partial \tau}-1;
+\label{eq.A3}
+\end{equation*}
+\begin{equation*}\tag{A4}
+q_\tau=\frac{\partial \omega}{\partial \tau}.
+\label{eq.A4}
+\end{equation*}
+Responses in foreign producer price and consumer price to domestic import tariff and domestic environmental tax are given by
+\begin{equation*}\tag{A5}
+p^*_t=\frac{\partial \omega}{\partial t};
+\label{eq.A5}
+\end{equation*}
+\begin{equation*}\tag{A6}
+q^*_t=\frac{\partial \omega}{\partial t};
+\label{eq.A6}
+\end{equation*}
+\begin{equation*}\tag{A7}
+p^*_\tau=\frac{\partial \omega}{\partial \tau};
+\label{eq.A7}
+\end{equation*}
+\begin{equation*}\tag{A8}
+q^*_\tau=\frac{\partial \omega}{\partial \tau}.
+\label{eq.A8}
+\end{equation*}
+Differentiating the world market equilibrium condition with respect to home import tariff and home environmental tax yields,
+\begin{equation*}\tag{A9}
+Kd_q q_t-X_p p_t+K^* d^*_{q^*} q^*_t-X^*_{p^*} p^*_t=0;
+\label{eq.A9}
+\end{equation*}
+and 
+\begin{equation*}\tag{A10}
+Kd_q q_\tau-X_p p_\tau+K^* d^*_{q^*} q^*_\tau-X^*_{p^*} p^*_\tau=0;
+\label{eq.A10}
+\end{equation*}
+Using results from (\ref{eq.A1})-(\ref{eq.A8}) in (\ref{eq.A9}) and (\ref{eq.A10}) gives 
+\begin{equation*}\tag{A11}
+\frac{\partial \omega}{\partial t}=-\frac{Kd_q-X_p}{(Kd_q-X_p)+(K^* d^*_{q^*} -X^*_{p^*})}\equiv \phi;
+\label{eq.A11}
+\end{equation*}
+and 
+\begin{equation*}\tag{A12}
+\frac{\partial \omega}{\partial \tau}=-\frac{X_p}{(Kd_q-X_p)+(K^* d^*_{q^*} -X^*_{p^*})}\equiv \sigma.
+\label{eq.A12}
+\end{equation*}
+
+Expression (\ref{eq.A11}) gives the terms of trade effect of a change in domestic trade policy on international price. This effect is negative in case of an import tariff or export subsidy.
+
+Expression (\ref{eq.A12}) is positive and indicates a reduction in competitiveness of the sector subject to an environmental tax. This also reflects emission leakage owing to a rise in foreign production from a rise in international price driven by stringent environmental regulations at home.
+
+We now begin computing the marginal effects of a change in trade policy and environmental policy for each component of the political welfare function.
+
+Using results in (\ref{eq.A11}) in (\ref{eq.A9}) and (\ref{eq.A12}) in (\ref{eq.A10}) gives the following:
+\begin{equation*}\tag{A13}
+(Kd_q -X_p)(1-\phi)= -(K^* d^*_{q^*} -X^*_{p^*})\phi;
+\label{eq.A13}
+\end{equation*}
+and 
+\begin{equation*}\tag{A14}
+Kd_q \sigma-X_p (\sigma-1)=-(K^* d^*_{q^*} -X^*_{p^*})\sigma;
+\label{eq.A14}
+\end{equation*}
+
+\textbf{Effect on rents of industry lobbies:}
+\begin{equation*}\tag{A15}
+\frac{\partial \Pi(t,\tau, \pi)}{\partial t}=X(1+\phi);
+\label{eq.A15}
+\end{equation*}
+\begin{equation*}\tag{A16}
+\frac{\partial \Pi(t,\tau, \pi)}{\partial \tau}=X(\sigma-1);
+\label{eq.A16}
+\end{equation*}
+
+\textbf{Effect on consumer surplus:}
+\begin{equation*}\tag{A17}
+\frac{\partial S(\boldsymbol{t,\tau, \pi})}{\partial t}=-d(1+\phi);
+\label{eq.A17}
+\end{equation*}
+\begin{equation*}\tag{A18}
+\frac{\partial S(\boldsymbol{t,\tau, \pi})}{\partial \tau}=-d\sigma.
+\label{eq.A18}
+\end{equation*}
+
+\textbf{Effect on revenue from trade policy:}
+\begin{equation*}\tag{A19}
+\frac{\partial r(\boldsymbol{t,\tau, \pi})}{\partial t}=\frac{1}{K}\big[(Kd-X)+t(1+\phi)(Kd_q-X_p)\big];
+\label{eq.A19}
+\end{equation*}
+\begin{equation*}\tag{A20}
+\frac{\partial r(\boldsymbol{t,\tau, \pi})}{\partial \tau}=\frac{1}{K}t\big[Kd_q\sigma-X_p(\sigma-1)\big].
+\label{eq.A20}
+\end{equation*}
+
+\textbf{Effect on revenue from environmental policy:}
+\begin{equation*}\tag{A21}
+\frac{\partial e(\boldsymbol{t,\tau, \pi})}{\partial t}=\frac{1}{K}\tau X_p(1+\phi);
+\label{eq.A21}
+\end{equation*}
+\begin{equation*}\tag{A22}
+\frac{\partial e(\boldsymbol{t,\tau, \pi})}{\partial \tau}=\frac{1}{K}\big[X+\tau X_p(\sigma-1)\big].
+\label{eq.A22}
+\end{equation*}
+
+\textbf{Effect on environmental damage:}
+\begin{equation*}\tag{A23}
+\frac{\partial \xi(\boldsymbol{t,\tau, \pi})}{\partial t}=(1-\theta)E_X X_p(1+\phi)+\theta E^*_{X^*}X^*_{p^*}\phi;
+\label{eq.A23}
+\end{equation*}
+\begin{equation*}\tag{A24}
+\frac{\partial \xi(\boldsymbol{t,\tau, \pi})}{\partial \tau}=(1-\theta)E_X X_p(\sigma-1)+\theta E^*_{X^*}X^*_{p^*}\sigma.
+\label{eq.A24}
+\end{equation*}
+
+Utilising the expressions (\ref{eq.A15})-(\ref{eq.A24}) in the first-order condition (\ref{eq.21}) for both trade and environmental policy yields the best response functions (\ref{eq.23}) and (\ref{eq.24}). Solving the two equations simultaneously gives the results (\ref{eq.25}) and (\ref{eq.26}).
+
+
+
+
+
+
+\section*{Appendix B: Incomplete Information} \label{Appendix B}
+Integrating both sides of expression (\ref{eq.46}), we get
+\begin{equation*}
+\bigintsss_0^a \dot{G}(\tilde{a})d\tilde{a}=\bigintsss_0^a W(T(\tilde{a}))d\tilde{a};
+\end{equation*}
+\begin{equation*}
+\Rightarrow G(a)-G(0)=\bigintsss_0^a W(T(\tilde{a}))d\tilde{a};
+\end{equation*}
+\begin{equation}\tag{B1}
+\Rightarrow G(a)=G(0)+\bigintsss_0^a W(T(\tilde{a}))d\tilde{a}.
+\label{eq.B1}
+\end{equation}
+
+Next, we compute the expected rent of the incumbent to be given up by the lobby. 
+
+Differentiating the product of the rent function of the incumbent and the distribution function of $a$ yields
+\begin{equation}\tag{B2}
+\frac{d}{da}\{G(a).F(a)\}=F(a).\dot{G}(a)+G(a).f(a); \; \; [\text{using the product rule}]
+\label{eq.B2}
+\end{equation}
+where 
+\begin{equation*}
+\frac{d}{da}F(a)=f(a).
+\end{equation*}
+
+Integrating both sides of (\ref{eq.B2}) over the support of $a$ gives
+\begin{equation*}
+\bigintsss_0^{a^M}\frac{d}{da} \{G(a).F(a)\}da=\bigintsss_0^{a^M}\dot{G}(a).F(a)da+\bigintsss_0^{a^M}G(a).f(a)da;
+\end{equation*}
+\begin{equation*}
+\Rightarrow \bigintsss_0^{a^M}G(a).f(a)da=G(a).F(a) \Bigg\rvert_0^{a^M}-\bigintsss_0^{a^M}\dot{G}(a).F(a)da;
+\end{equation*}
+\begin{equation*}
+\Rightarrow \bigintsss_0^{a^M}G(a).f(a)da=G(a^M).F(a^M)-G(0).F(0)-\bigintsss_0^{a^M}\dot{G}(a).F(a)da.
+\end{equation*}
+
+Since $F(0)=0$ and $F(a^M)=1$, we have
+\begin{equation}\tag{B3}
+ \bigintsss_0^{a^M}G(a).f(a)da=G(a^M)-\bigintsss_0^{a^M}\dot{G}(a).F(a)da.
+ \label{eq.B3}
+\end{equation}
+
+Using the results from (\ref{eq.46}) and (\ref{eq.B1}) in (\ref{eq.B3}) yields
+\begin{equation}\tag{B4}
+ \bigintsss_0^{a^M}G(a).f(a)da=G(0)+\bigintsss_0^{a^M} W(T(a))da-\bigintsss_0^{a^M}W(T(a)).F(a)da;
+ \label{eq.B4}
+\end{equation}
+which gives us the expression for the expected rent of the incumbent.
+
+Substituting the above result in the objective function (\ref{eq.49}) yields
+\begin{equation}\tag{B5}
+\begin{split}
+\underset{\{T(a),G(a)\}}{Max}   \bigintsss_0^{a^M}\Big[\Big\{l+\Pi(T(a))+\alpha K\{S(\mathbf{T(a)})+r(\mathbf{T(a)})+e(\mathbf{T(a)})-\xi(\mathbf{T(a)})\}+aW(T(a))\\+\Sgm_{j\neq i,j \in L} C_j(T(a))\Big\}f(a)da-W(T(a))+W(T(a)).F(a)\Big]da-G(0)
+\end{split}
+\label{eq.B5}
+\end{equation}
+
+Now, considering the second and third terms on the right-hand side of expression (\ref{eq.B4}) and multiplying both the numerator and denominator with $f(a)$ give us
+\begin{equation*}
+\bigintsss_0^{a^M} W(T(a))da-\bigintsss_0^{a^M}W(T(a)).F(a)da=\bigintsss_0^{a^M} \frac{W(T(a))}{f(a)}f(a)da-\bigintsss_0^{a^M}\frac{W(T(a)).F(a)}{f(a)}f(a)da;
+\end{equation*}
+\begin{equation}\tag{B6}
+\Rightarrow \bigintsss_0^{a^M} W(T(a))da-\bigintsss_0^{a^M}W(T(a)).F(a)da=\bigintsss_0^{a^M} \bigg \{\frac{1-F(a)}{f(a)}\bigg\}W(T(a))f(a)da.
+\label{eq.B6}
+\end{equation}
+
+Using the result in (\ref{eq.B6}) in (\ref{eq.B5}) simplifies to
+\begin{equation}\tag{B7}
+\begin{split}
+\underset{\{T(a),G(a)\}}{Max}   \bigintsss_0^{a^M}\Bigg[\Big\{l+\Pi(T(a))+\alpha K\{S(\mathbf{T(a)})+r(\mathbf{T(a)})+e(\mathbf{T(a)})-\xi(\mathbf{T(a)})\}+aW(T(a))\\+\Sgm_{j\neq i,j \in L} C_j(T(a))\Big\}-\bigg \{\frac{1-F(a)}{f(a)}\bigg\}W(T(a))\Bigg]f(a)da-G(0)
+\end{split}
+\label{eq.B7}
+\end{equation}
+\begin{equation}\tag{B8}
+\begin{split}
+\Rightarrow \underset{\{T(a),G(a)\}}{Max}   \bigintsss_0^{a^M}\Bigg[\Big\{l+\Pi(T(a))+\alpha K\{S(\mathbf{T(a)})+r(\mathbf{T(a)})+e(\mathbf{T(a)})-\xi(\mathbf{T(a)})\}\\+\Sgm_{j\neq i,j \in L} C_j(T(a))\Big\}+\bigg \{a-\frac{1-F(a)}{f(a)}\bigg\}W(T(a))\Bigg]f(a)da-G(0)
+\end{split}
+\label{eq.B8}
+\end{equation}
+
+Maximising the objective function in (\ref{eq.B8}) pointwise gives the results (\ref{eq.50}) and (\ref{eq.51}).
+\end{document}

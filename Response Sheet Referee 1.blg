@@ -1,0 +1,56 @@
+This is BibTeX, Version 0.99d (TeX Live 2018)
+Capacity: max_strings=100000, hash_size=100000, hash_prime=85009
+The top-level auxiliary file: Response Sheet Referee 1.aux
+The style file: apalike.bst
+Database file #1: Paper1.bib
+Repeated entry---line 359 of file Paper1.bib
+ : @article{colantone2019surge
+ :                            ,
+I'm skipping whatever remains of this entry
+Warning--empty publisher in CWS
+Warning--can't use both volume and number fields in korhonen2019economic
+Warning--empty publisher in wb2024
+Warning--empty publisher in wits2023
+Warning--empty publisher in wits2024
+You've used 18 entries,
+            1935 wiz_defined-function locations,
+            588 strings with 7040 characters,
+and the built_in function-call counts, 6611 in all, are:
+= -- 659
+> -- 188
+< -- 19
++ -- 70
+- -- 58
+* -- 544
+:= -- 1138
+add.period$ -- 55
+call.type$ -- 18
+change.case$ -- 115
+chr.to.int$ -- 18
+cite$ -- 23
+duplicate$ -- 267
+empty$ -- 506
+format.name$ -- 86
+if$ -- 1294
+int.to.chr$ -- 1
+int.to.str$ -- 0
+missing$ -- 22
+newline$ -- 93
+num.names$ -- 54
+pop$ -- 92
+preamble$ -- 1
+purify$ -- 119
+quote$ -- 0
+skip$ -- 209
+stack$ -- 0
+substring$ -- 526
+swap$ -- 32
+text.length$ -- 3
+text.prefix$ -- 0
+top$ -- 0
+type$ -- 100
+warning$ -- 5
+while$ -- 62
+width$ -- 0
+write$ -- 234
+(There was 1 error message)

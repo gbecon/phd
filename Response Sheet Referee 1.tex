@@ -1,0 +1,411 @@
+\documentclass[10pt,a4paper]{article}
+
+\newtheorem{theorem}{{\sc Theorem}}
+\newcommand{\bt}{\begin{theorem}}
+\newcommand{\et}{\end{theorem}}
+%\setlength{\textheight}{600pt} \setlength{\textwidth}{400pt}
+\newcommand{\newsection}[1]{\setcounter{equation}{0} \setcounter{theorem}{0}
+\section{#1}}
+%\renewcommand{\theequation}{\thesection .\arabic{equation}}
+\renewcommand{\thetheorem}{\thesection .\arabic{theorem}}
+\renewcommand{\baselinestretch}{1.1}
+\newcommand {\nnb }{\nonumber}
+\newcommand{\beq}{\begin{equation}}
+\newcommand{\eeq}{\end{equation}}
+\newcommand{\lgl}{\langle}
+\newcommand{\rgl}{\rangle}
+\newcommand{\NI}{\noindent}
+\newcommand{\bea}{\begin{eqnarray}}
+\newcommand{\eea}{\end{eqnarray}}
+\newcommand{\Del}{\Delta}
+\newcommand{\del}{\delta}
+\newcommand{\bta}{\beta}
+\newcommand{\sgm}{\sigma}
+\newcommand{\Sgm}{\Sigma}
+\newcommand{\pal}{\partial}
+\newcommand{\gma}{\gamma}
+\newcommand{\Gma}{\Gamma}
+\newcommand{\omg}{\omega}
+\newcommand{\Omg}{\Omega}
+\newcommand{\ot}{\otimes}
+\newcommand{\dg}{\dagger}
+\newcommand{\biot}{\bigotimes}
+\newcommand{\op}{\oplus}
+\newcommand{\lmd}{\lambda}
+\newcommand{\Lmd}{\Lambda}
+\newcommand{\tha}{\theta}
+\newcommand{\Tha}{\Theta}
+\newcommand{\al}{\alpha}
+\newcommand{\fal}{\forall}
+\newcommand{\ity}{\infty}
+\newcommand{\raro}{\rightarrow}
+\newcommand {\Raro}{\Rightarrow}
+\newcommand{\lra}{\Longrightarrow}
+\newcommand{\sbs}{\subset}
+\newcommand{\seq}{\subseteq}
+\newcommand{\llra}{\Longleftrightarrow}
+\newcommand{\vpp}{\vskip -.5em}
+\newcommand{\vsp}{\vskip 1em}
+\newcommand{\vspp}{\vskip 2em}
+\newcommand{\ul}{\underline}
+\newcommand{\ol}{\overline}
+\newcommand{\ve}{\varepsilon}
+
+\newcommand{\ben}{\begin{eqnarray*}}
+\newcommand{\een}{\end{eqnarray*}}
+\newtheorem{thm}{Theorem}
+\newtheorem{lem}{Lemma}
+\newtheorem{cor}{Corollary}
+\newtheorem{defn}{Definition}
+\newcommand{\noi}{\noindent}
+\newcommand{\pf}{{\bf Proof}}
+\renewcommand{\&}{and}
+
+%\setlength{\oddsidemargin}{0in} \setlength{\textwidth}{6.5in}
+%\setlength{\topmargin}{0in} \setlength{\textheight}{8.4in}
+\pagestyle{myheadings} \markright{{\sl }}\sloppy
+\setlength\parindent{24pt}
+%\usepackage{lineno}\linenumbers
+\usepackage{relsize}
+%\usepackage{emlines}
+\usepackage{amssymb}
+\usepackage{amsmath}
+\usepackage{graphics}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta, positioning}
+%\usepackage{parskip}
+\usepackage{latexsym}
+\usepackage{amsfonts}
+\usepackage{amsthm}
+\usepackage{graphicx}
+\usepackage{lscape}
+\usepackage{setspace} 
+\usepackage{multirow}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{xcolor}
+\usepackage[colorlinks=true,citecolor=blue,urlcolor=blue,linkcolor=blue]{hyperref}
+\usepackage{apacite}
+\usepackage{comment}
+%\usepackage{subfigure}
+\usepackage{subfig}
+\usepackage{threeparttable}
+\usepackage[sort&compress]{natbib}
+\usepackage{bigints}
+\usepackage{geometry}
+    %\usepackage{showframe} %This line can be used to clearly show the new margins
+\doublespacing
+    \newgeometry{vmargin={40mm}, hmargin={25mm,25mm}} 
+\usepackage{endnotes}
+%\let\footnote=\endnote
+\usepackage{calc}
+%\usepackage{lipsum}%% a garbage package you don't need except to create examples.
+
+
+
+
+\newlength{\depthofsumsign}
+\setlength{\depthofsumsign}{\depthof{$\sum$}}
+\newlength{\totalheightofsumsign}
+\newlength{\heightanddepthofargument}
+
+\newcommand{\nsum}[1][1.4]{% only for \displaystyle
+    \mathop{%
+        \raisebox
+            {-#1\depthofsumsign+1\depthofsumsign}
+            {\scalebox
+                {#1}
+                {$\displaystyle\sum$}%
+            }
+    }
+}
+\newcommand{\resum}[1]{%
+    \def\s{#1}
+    \mathop{
+        \mathpalette\resumaux{#1}
+    }
+}
+
+\newcommand{\resumaux}[2]{% internally
+    \sbox0{$#1#2$}
+    \sbox1{$#1\sum$}
+    \setlength{\heightanddepthofargument}{\wd0+\dp0}
+    \setlength{\totalheightofsumsign}{\wd1+\dp1}
+    \def\quot{\DivideLengths{\heightanddepthofargument}{\totalheightofsumsign}}
+    \nsum[\quot]%
+}
+
+% http://tex.stackexchange.com/a/6424/16595
+\makeatletter
+\newcommand*{\DivideLengths}[2]{%
+  \strip@pt\dimexpr\number\numexpr\number\dimexpr#1\relax*65536/\number\dimexpr#2\relax\relax sp\relax
+}
+\makeatother
+\date{}
+
+\begin{document}
+
+
+
+\begin{titlepage}
+\title{Trade and Environmental Policies with Special Interest Politics: A case of Asymmetric Information\\ 
+Response Sheet: Referee 1\\
+Old Manuscript ID:  JPET-24-02229 [email ref: DL-SW-4-a]}
+%\footnote{\emph{Acknowledgement}:- We would like to thank Sugata Dasgupta, Amlan Gupta, Sonali Roy, Debabrata Pal and two anonymous referee for detailed comments and audience for their valuable comments at 3rd International conference on South Asian Economic Development-2017 at SAU, New Delhi and PPEP-2017 conference at NIPFP. The usual disclaimer applies.}}
+
+\maketitle
+
+\vspace{5mm}
+\thispagestyle{empty}
+\end{titlepage}
+
+\renewcommand{\thepage}{\arabic{page}}
+\pagestyle{myheadings}
+\newpage
+
+We are thankful to Referee 1 for the invaluable comments on the manuscript. These have been extremely helpful in improving the quality of this work. Each comment has been addressed with sincerity and diligence. It has been a learning experience and we look forward towards the reconsideration for further review of the manuscript. 
+
+In the next section, we address each comment of the referee. For reference, we have included section numbers, page numbers, line numbers, footnote numbers, and equation numbers from the original manuscript.
+
+\section{Responses to comments}
+
+\begin{itemize}
+\item[(1)]  I think calling incumbent ‘politically motivated’ at various places does not seem to be appropriate because every political party/ incumbent, is in some way politically motivated and that’s why there are political parties. What has popularly been modelled recently is – consider an incumbent without labelling its type and maximise her/ his objective function assigning certain weights to the components (in your case -- lobby’s campaign finance contribution and citizen voters’ welfare), such as the term `a’ has been assigned. After getting the optimal solution you can interpret the behaviour of the incumbent, as `a’ varies. Since, you are not modelling the dynamics of incumbent’s objective function in an electoral term, therefore extreme values of `a’ do not seem to be that important, but general values including mid-values of `a’ where incumbent cares about the financial contribution vis-à-vis welfare of the citizen voters. Accordingly, you can interpret, what happens when weightage is assigned closer to citizen voters vis-à-vis financial contributions. In dynamic set up weight assigned will change in an interesting way, closer to the election.
+
+\textbf{Response} We concur with this comment and hence the phrase `politically motivated' has been dropped. Instead, the incumbent governments are characterised by the value of $a$ ($\lambda$ in the new manuscript) which gives the weight placed on the welfare of the general voters relative to campaign contribution.
+
+\item[(2)] I think, authors can improve the abstract by re-writing the results of the effect of tariff, environmental taxes on the incumbent, lobby, and citizen voters’ objectives under perfect and asymmetry of information. The term ‘Politically motivated’ does not signify it’s importance in this set up, as stated in the last comment. Also, use of the term `welfare’ needs to be contextualised in this paper. That is, are you talking about aggregate utility, social welfare, or is it consumer surplus + producer surplus=total welfare?
+
+\textbf{Response} The abstract mentions the main results of the paper. The adverse effect on the general voters owing to poor environmental quality has been added. 
+
+Section 3.4.1 pg. 10, footnote 19 defines `welfare'. This comprises aggregate labour income, aggregate rent from all the sector-specific inputs, and lumpsum transfers including consumer surplus net of environmental damage, and revenues from trade and environmental policies. Hence, this includes total welfare comprising producer surplus, consumer surplus net of environmental damage, and government revenue from trade and environmental policies.
+
+\item[(3i)] Page No. 01 (line 1-10): ``Why are nations increasingly espousing anti-globalisation measures in recent times? One of the primary reasons for this move has been the upsurge of nationalism and economic conservatism worldwide."
+Provide footnote if there are any anti-globalisation measures by countries. Support this argument by the citation or evidence.
+
+\textbf{Response} The introduction and literature review sections have been condensed and re-written. However, we have added footnotes and citations to substantiate our arguments. These are included in footnote 1, pg. 2.
+
+``....This has been well documented by \cite{colantone2019surge}  and \cite{ganga2022economic} on how anti-globalisation measures adversely affect low-skilled workers, generating persistent employment and income losses in import-competing regions. This creates a fertile ground for political parties promising protectionist policies for electoral gains.
+
+A few examples of anti-globalisation measures are the United States (US)-China trade war (2018), US’s‘America First’ and ‘Make America Great Again’ policy (Kiely, 2021), the Brexit movement and the associated Euroscepticism (2016- 20), US withdrawal from the Trans-Pacific Partnership (TPP), India’s ‘Atmanirbhar Bharat’ and ‘Make-in-India’ policy, India’s withdrawal from the trade bloc, Regional Comprehensive Economic Partnership (RCEP) in 2019, subsidies in the agricultural sector in India and the European Union (EU), and the sanctions by Russia on food imports from the US and the EU in 2014."
+
+
+\item[(3ii)] In line 2-5, how are you measuring growing nationalism? I think some support by evidence or citation is important. Just an argument is not enough.
+
+\textbf{Response} These are included in footnote 1, pg. 1.
+
+\item[(3iii)] Similarly, when you write – “a rise in the patronage of local goods...” Substantiate the argument by evidence/ citation.
+
+\textbf{Response} These arguments are added in line 26, pg. 1.
+
+``....The sanctions by Russia on food imports, particularly fish, milk, fruits and vegetables \citep{korhonen2019economic}, led to a significant decline in the import share of food products from the US from 2.79 per cent in 2014 to 1.88 per cent in 2021 \citep{wits2024}. At the same time, the domestic food production index (at 2014-16 prices) rose from 97.5 in 2014 to 126.4 in 2022 \citep{wb2024}. These policies are directed to protect domestic interests from foreign competition." 
+
+\item[(3iv)]Line 5-8- “In the economic sphere, nationalism and conservatism manifest through inward-looking policies”. Substantiate the argument by evidence.
+
+\textbf{Response} An example is added in line 26, pg. 1 and in footnote 2.
+
+``...These include erecting tariff walls, imposing quota restrictions and even sanctions, granting production and export subsidies, choosing lax environmental regulations, restricting foreign investment and foreign ownership of domestic assets, and promoting economic self-reliance.
+
+A few examples on protectionist measures: the US impositon of import tariffs of 25 per cent on steel and 10 per cent on aluminium in the name of fair trade and national security \citep{CWS}; discriminatory tariffs on imports from China, Turkey, and India; converting tariffs on steel and aluminium imports from the European Union (EU), the United Kingdom (UK), Japan, and South Korea into voluntary export restraints and quotas; hesitance towards re-joining the TPP; enacting subsidy programmes for domestic industries; imposing capital controls and stricter rules of origin in the automotive sector \citep{schoenbaum2023biden}. 
+
+In India, the average most favoured nations (MFN) tariffs rose from 13 per cent in 2014 to nearly 18 per cent in 2020. Domestic protection has been the highest in the agricultural sector at 35 per cent, followed by low-skill manufacturing at 10 per cent \citep{wits2023}. India turned down the free trade agreement known as the Regional Comprehensive Economic Partnership (RCEP)."
+
+\item[(3v)]At line 8th, ‘soft promotion’ of autarky can be better replaced by any other appropriate words.
+
+\textbf{Response} Since the introduction and literature review sections have been re-written, this phrase has been removed.
+
+\item[(3vi)]At line 9-10, provide evidence (any article) which talks about the causality as how radical environmentalism is anti-industry.
+
+\textbf{Response} A few studies on this aspect have been cited in line 32, pg. 1.
+
+``.....Moreover, the advocates of protectionist policies also consider radical environmentalism as anti-industry as it affects the competitiveness of domestic industries \citep{fisher2011voluntary, greenstone2002impacts, ambec2006can, farzin2014does, wen2016does, bohmelt2022environmental, wang2022influence, wang2022impact}."
+
+
+\item[(3vii)]2nd Paragraph page 01: “The severe wave of anti-globalisation hit the world with the victory of Donald Trump as the United States (US) President in the year 2017.” How do you establish the causality?
+
+\textbf{Response} The is discussed in footnote 1, pg. 1.
+
+``....A few examples of anti-globalisation measures are the United States (US)-China trade war (2018), US's`America First' and ‘Make America Great Again’ policy \citep{kiely2021conservatism},..."
+
+\item[(3viii)]Page No. 2, 1st paragraph (Line 2-3): Provide data sources for import tariffs of 25\%........ Similarly, line 6-7 India announced a hike in tariffs on 29 US items. If this data is from CWS, 2018 then it is fine. Check (CWS, 2018) has been cited twice.
+
+\textbf{Response} These are included in footnote 1, pg. 1.
+
+``...A few examples on protectionist measures: the US impositon of import tariffs of 25 per cent on steel and 10 per cent on aluminium in the name of fair trade and national security \citep{CWS};..."
+
+\item[(3ix)]Similarly, provide citation/ data sources for “The average most favoured nations (MFN) tariffs for India rose from 13 per cent in 2014 to nearly 18 per cent in 2020. Domestic protection has been the highest in the agricultural sector at 35 per cent, followed by low- skill manufacturing at 10 per cent.”
+
+\textbf{Response} The citation has been added in footnote 2, pg. 1
+
+....``In India, the average most favoured nations (MFN) tariffs rose from 13 per cent in 2014 to nearly 18 per cent in 2020. Domestic protection has been the highest in the agricultural sector at 35 per cent, followed by low-skill manufacturing at 10 per cent \citep{wits2023}. India turned down the free trade agreement known as the Regional Comprehensive Economic Partnership (RCEP)."
+
+\item[(4)] Literature Review can be divided in a certain way like – theme, methods etc. I think you tried doing theme-based literature review and mostly clustered around trade and environmental policies and special interest politics. I think you can organise it better, by segregating subthemes, or dealing with different kind of questions raised (like - corruptions) in the broad framework of trade and environmental policies and special interest politics.
+
+\textbf{Response} The literature review has been condensed. Studies that are closely related to the research questions addressed in the paper have been discussed.
+
+\item[(5)] Page 8, 2nd last paragraph, 3rd line: ``The study models the interaction between semi- benevolent regulators and industry lobbies.” It’s unclear here what are you trying to infer from semi-benevolent.
+
+\textbf{Response} Since the term semi-benevolent is misleading, we have defined an incumbent who not only cares for the welfare of the general voters but also campaign contributions from special interest groups. If he/she can improve the welfare of the general voters, it increases the likelihood of getting re-elected. At the same time, if he/she caters to the interests of certain groups in the population by choosing policies in their favour, he/she receives campaign funds that help in financing election expenditure.
+
+\item[(6)] ``The world comprises two large open economies, namely, home, and foreign. The political and economic structures are assumed to be identical across the nations. However, tastes and preferences, factor endowments and political scenarios may differ.”
+The last two sentences are contradictory to each other. You should consider it re-writing. Additionally, what do you mean by political and economic structures, and political scenario. It is unclear.
+
+\textbf{Response} The explanation has been added in Section 3, pg. 5, line no. 142.
+
+``.....The political and economic structures are assumed to be identical across the nations, that is, they share similar government structures and economic systems such as democracy. However, tastes and preferences, factor endowments and political scenarios may differ. One country may prefer certain types of goods such as consumption goods over capital goods, public goods over private goods. The endowment of natural resources, availability of means of production such as labour, capital, land, may differ across the two countries. They may also differ in political scenarios such as the degree of political stability, well-defined property rights, robust institutions and governance."  
+
+\item[(7)] Page No. 07, 2nd paragraph: Rather writing damage function obeys standard properties, write those properties directly (may be in the footnote). Eg. Damage function follows following properties: ...........
+
+\textbf{Response} This has been included in footnote 10 on pg. 6.
+
+``.....An increase in domestic (foreign) producer price of good $X_i (X^*_i)$ leads to a rise in domestic (foreign) emissions at an increasing rate, that is, 
+
+\begin{equation*}
+\frac{\partial E_i}{\partial p_i}>0;\;\; \frac{\partial^2 E_i}{\partial p^2_i}>0
+\end{equation*}
+and 
+\begin{equation*}
+\frac{\partial E^*_i}{\partial p^*_i}>0;\;\; \frac{\partial^2 E^*_i}{\partial {p^*_i}^2}>0
+\end{equation*}..."
+
+\item[(8)] With respect to Eq. (4), provide the marginal conditions in appendix even if it is obvious. The 2nd last line just after Eq. (5), it should be d is the vector of home country demand. Derivation of the Indirect utility function has not been shown and not even explained.
+
+\textbf{Response} These conditions have been added in footnote 14 on pg. 7
+
+``.....Substituting the expression for $c_Z$ from (\ref{eq.3}) in (\ref{eq.1}) yields
+\begin{equation*}
+U_k=I-\nsum^n_{i=1} q_i c_{X_i}+\nsum^n_{i=1} u_i(c_{X_i})-\xi.  
+\end{equation*}
+
+The first-order condition for utility maximisation is given by
+\begin{equation*}
+\frac{\partial U_k}{\partial c_{X_i}}= -q_i+\frac{\partial u_i}{\partial c_{X_i}}=0.
+\end{equation*}
+
+which implies
+\begin{equation*}
+q_i=\frac{\partial u_i}{\partial c_{X_i}}.
+\end{equation*}
+..."
+
+We have rectified the sentence after eq.5 where $\boldsymbol{d}$ is the vector of home country demand.
+
+The derivation of the indirect utility function has been included in footnote 16 on pg.8. 
+
+``......The indirect utility function is the value function of the utility maximisation problem subject to the budget constraint. When preferences are quasi-linear, the indirect utility function can be expressed as the sum of the utility derived from the consumption of non-numeraire goods and the utility from consumption of the numeraire good, which is basically the residual income remaining  after expenditures on the non-numeraire goods.
+
+In the present context, demand for the numeraire good in equilibrium can be expressed as
+\begin{equation*}
+d_Z=I-\boldsymbol{q'd},
+\end{equation*}
+where $\boldsymbol{d}$ is the equilibrium demand vector in the home country, obtained from the utility maximisation problem.
+
+Substituting the expression for $d_Z$ in the utility function yields
+\begin{equation*}
+V(\boldsymbol{q}, I)\equiv U_k(d_Z(\boldsymbol{q}, I), \boldsymbol{d(q)})=I-\boldsymbol{q'd}+\boldsymbol{j'u}-\xi=I+S(\boldsymbol{q}).
+\end{equation*}
+  is given as
+\beq \tag{6}
+V(\boldsymbol{q}, I)=I-\boldsymbol{q'd}+\boldsymbol{j'u}-\xi=I+S(\boldsymbol{q}).
+\label{eq.6}
+\end{equation}
+..."
+\item[(9)] Page No. 08, 1st Paragraph: Cite Ricardo-Viner.
+
+\textbf{Response} The Ricardo-Viner framework was developed by \cite{jones1971three}. This is cited in section 3.2, pg. 8.
+
+\item[(10)] Section 3.4 Complete Information: I could not understand why suddenly advalorem trade appears here. In this section in the 2nd paragraph, calling it `impact on the welfare
+of owners’, I think `return to the factors’ seem more appropriate. Also, this paragraph should be re-written, particularly from ... On the other hand, environmental taxes disincentivise production by reducing ...... Consequently, a subset of such groups may jointly pursue their common interest to the incumbent government. There is only one lobby.
+
+\textbf{Response} The incumbent uses trade and environmental policies to regulate trade flows and environmental pollution. These also act as potential tools for redistribution of income. Advalorem tariff is one of such policies used to regulate trade.
+
+The difference between return to the factors and welfare of the factor owners is that the returns are from the sector specific inputs. However, these owners of sector-specific input also supply labour which is mobile across sectors. This generates labour income. Moreover, the incumbent redistributes the benefits from consumer surplus net of disutility from environmental damage and revenues from trade and environmental policies in a lump sum fashion to the lobby in sector $i$. Therefore, returns constitute one of the components of aggregate welfare of the sector-specific input owners. This has also been discussed in footnote 17, pg. 10, Section 3.4.1.
+
+Since environmental taxes are imposed on emissions and the emission intensity is unity, it directly affect production. In microeconomic theory of taxation on producers in perfectly competitive markets, a tax on production shifts the supply curve to the left owing to a rise in production costs, given the demand curve. This raises the price that consumers pay and reduces the price that sellers receive, which disincentivise production. This is mentioned in footnote 18, pg. 10, Section 3.4.1.
+
+$\alpha_J$ fraction of the population $K$ form lobbies and $J$ is the set of organised sectors and hence there is more than one lobby. 
+
+\item[(11)] Check the notation $M$ and $M^*$ that you have used in equation 16. It seems $M$ is domestic imports and $M^*$ is foreign country imports. Also, you have used * to denote optimal solution and foreign country variables.
+
+\textbf{Response} The world market equilibrium is given by the condition that home imports must equal foreign exports, that is,
+
+\begin{equation*}
+Kd-X=X^*-K^*d^*;
+\end{equation*}
+
+where $Kd-X=M$ and $X^*-K^*d^*=-M^*$ denote home imports and foreign exports, respectively. 
+
+$*$ is used to denote variables in the foreign country. For equilibrium outcomes, $t^0$ and $\tau^0$ have been used in case of complete information and $t^I$ and $\tau^I$ under incomplete information.
+
+\item[(12)] In proposition 1 and the sections followed, check the term `equilibrium response’ if it’s a good idea to replace it by `best response’, because in the sequence of the analysis of the games, equilibrium is the result of best response of the players.
+In Proposition 1(b) the use of the term $T^i$ seems confusing as you have already used `i’ for industry.
+Just after equation 17, ‘Broadly Speaking’ appears casual. Reshape in an academic writing.
+
+\textbf{Response} `Equilibrium response' is defined as the Nash equilibrium outcome. `Best response', on the other hand, is a strategy function of one player which depends on the strategies of the other player, in a two-player game. Hence, the phrase `Equilibrium response' has been used to denote the Nash equilibrium outcomes.
+
+The term $\boldsymbol{T^i}$ has been replaced by $\boldsymbol{T '}$ in definition (18) in Section 3.6, line no. 307, pg. 13.
+
+The words `Broadly Speaking' have been replaced by the word, `Notably', in Section 3.6, line no. 311, pg. 14.
+
+\item[(13)] Page No. 15, 1st paragraph: I am not completely against the term `benevolence’, but I am not sure whether using this is required here, because it’s implications will be multifaceted. You may like to explain this in footnote. In the next line just using the $\bar{a}$ is fine rather $a^M$.
+
+\textbf{Response} The term benevolence is captured by the value of the parameter $a$ ($\lambda$ in the new manuscript) is the weight placed on the welfare of the general voters relative to campaign contributions. In our study, we consider that a rise in the weight indicates the incumbent becoming more benevolent. This has been explained in footnote 4, pg. 2, Section 2.
+
+From section 3.7 onwards, $\bar{\lambda}$ has been used instead of $\lambda^M$.
+
+\item[(14)] In the paragraph after eq. (31) you have used the term `government has to announce its type’. So far, you have not used the term `government type’ in the model, hence this creates confusion. You can simple say – incumbent’s policy preference. Subsequently, in the last 4 lines before eq. (32), authors have started using more/ less politically inclined incumbent. This part is unclear, and this complication is undesirable. You can consider it re-writing it.
+
+\textbf{Response} The phrase `government type’ has been replaced by the incumbent's policy preference and political inclination has been rephrased in terms of the value of the parameter $\lambda$.
+
+\item[(15)] I feel, the term `a’ which is the weight parameter considered by authors seems to be disappearing at many places in the in-text analyses. See, if you can replace it by some latin letters.
+
+\textbf{Response} We have replaced $a$ by $\lambda$.
+
+
+\item[(16)] There is typo in eq. (35) as $C(a)$ and $(a, \hat{a}) \in \Upsilon^2$ makes reader confusing. Similarly, just after equation (37). There is a typo in the line just after equation (41).
+
+\textbf{Response} Eq.35 (eq.51 in the new manuscript) shows that
+the incumbent with a weight $\lambda$ will derive the aggregate utility which is at least as good
+as the aggregate utility if it were to announce the parameter as $\hat{\lambda}$. So, it is in the best interest of the incumbent to reveal its true preferences. $(a, \hat{a})$ is a point on a two dimensional plane.
+
+Since the proof of Proposition 3 was revised, eq.41 was removed along with the connecting sentence with a typo.
+
+\item[(17)] The line before equation (42) “incumbent of type a” creates confusion. Similarly, $\boldsymbol{T}(a, a)$ and $\boldsymbol{T}(a, \hat{a})$ needs explanation in terms of the deviation of incumbent’s policy preference from the preference ‘a’.
+
+\textbf{Response} The statements have been edited as
+
+``....if the incumbent with a weight attached to the welfare of the general voters relative to campaign contributions, $\lambda$ accepts the contract, its aggregate utility is at least as good as the aggregate utility if it were to announce the parameter, $\hat{\lambda}$ instead of its true value, $\lambda$." in Section 3.7.3, line no.543, pg. 25.
+
+
+\item[(18)]  I think authors should be consistent with the use of notations. Eg. $\dot{T}$ can be well replaced by $T_a$  the way $X_p$ has been used for the derivative of $X$ with respect to $P$.
+
+\textbf{Response} Instead of $\dot{T}$, we have used the notation $\frac{\partial T}{\partial \lambda}$.
+
+These notations appear in Section 3.7.3, eq.60 (pg. 26), eq. 65 (pg. 27), eq.76 (pg. 28) and in Section 3.8 (pg. 30-31).
+
+\item[(19)]  Following equation (44), and (45), eq. (46) implies $G(\dot{T(a)})=W(T(a))=0$ and not greater than zero. Rework on this and clarify it. Based on these observations interpretation of Proposition 3 is going to change.
+
+\textbf{Response} We have reworked on Proposition 3 and prove the incentive compatibility conditions. This appears in Section 3.7.3, eq.49-60 (pgs.25-26). It must be noted that in case of incomplete information, optimal policies are obtained from the constrained expected utility maximisation problem of the principal (here lobbies) and hence the first-order conditions change and $\frac{\partial G(\boldsymbol{T}(\lambda))}{\partial T_i}\neq 0$ and hence $\frac{\partial G(\boldsymbol{T}(\lambda))}{\partial \lambda}=\frac{\partial G(\boldsymbol{T}(\lambda))}{\partial T_i} \frac{\partial T_i(\lambda))}{\partial \lambda}\neq 0$. This has been proved in Section 3.8 (pg.30-31).
+
+\item[(20)]  In the line just after eq. (52) the use of the term `honest politician’ is unclear, because you have not defined earlier, what is honest politician and what is not.
+
+\textbf{Response} Since the phrase `honest politician’ is confusing, we use the word `benevolent' in its place. This appears after eq.70, line no. 589, pg. 29. 
+
+\item[(21)] Check the way Grossman Helpman (1994, 9) should be cited. Cross check your bibtex file.
+
+\textbf{Response} This has been rectified in line no. 596, pg. 29.
+
+\item[(22)] I have gone through each of the equilibrium results (optimum solution), but you need to doubly check about the solutions and its interpretations.
+
+\textbf{Response} We are thankful to the referee for investing his/her time in reviewing the manuscript. We have redone the entire exercise and solved mathematical model twice. All results and interpretation have been revised.
+
+
+\end{itemize}
+
+
+
+\newpage
+%\section{References}
+\bibliographystyle{apalike}
+\bibliography{Paper1}
+\end{document}

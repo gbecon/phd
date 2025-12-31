@@ -1,0 +1,594 @@
+\documentclass[10pt,a4paper]{article}
+
+\newtheorem{theorem}{{\sc Theorem}}
+\newcommand{\bt}{\begin{theorem}}
+\newcommand{\et}{\end{theorem}}
+%\setlength{\textheight}{600pt} \setlength{\textwidth}{400pt}
+\newcommand{\newsection}[1]{\setcounter{equation}{0} \setcounter{theorem}{0}
+\section{#1}}
+%\renewcommand{\theequation}{\thesection .\arabic{equation}}
+\renewcommand{\thetheorem}{\thesection .\arabic{theorem}}
+\renewcommand{\baselinestretch}{1.1}
+\newcommand {\nnb }{\nonumber}
+\newcommand{\beq}{\begin{equation}}
+\newcommand{\eeq}{\end{equation}}
+\newcommand{\lgl}{\langle}
+\newcommand{\rgl}{\rangle}
+\newcommand{\NI}{\noindent}
+\newcommand{\bea}{\begin{eqnarray}}
+\newcommand{\eea}{\end{eqnarray}}
+\newcommand{\Del}{\Delta}
+\newcommand{\del}{\delta}
+\newcommand{\bta}{\beta}
+\newcommand{\sgm}{\sigma}
+\newcommand{\Sgm}{\Sigma}
+\newcommand{\pal}{\partial}
+\newcommand{\gma}{\gamma}
+\newcommand{\Gma}{\Gamma}
+\newcommand{\omg}{\omega}
+\newcommand{\Omg}{\Omega}
+\newcommand{\ot}{\otimes}
+\newcommand{\dg}{\dagger}
+\newcommand{\biot}{\bigotimes}
+\newcommand{\op}{\oplus}
+\newcommand{\lmd}{\lambda}
+\newcommand{\Lmd}{\Lambda}
+\newcommand{\tha}{\theta}
+\newcommand{\Tha}{\Theta}
+\newcommand{\al}{\alpha}
+\newcommand{\fal}{\forall}
+\newcommand{\ity}{\infty}
+\newcommand{\raro}{\rightarrow}
+\newcommand {\Raro}{\Rightarrow}
+\newcommand{\lra}{\Longrightarrow}
+\newcommand{\sbs}{\subset}
+\newcommand{\seq}{\subseteq}
+\newcommand{\llra}{\Longleftrightarrow}
+\newcommand{\vpp}{\vskip -.5em}
+\newcommand{\vsp}{\vskip 1em}
+\newcommand{\vspp}{\vskip 2em}
+\newcommand{\ul}{\underline}
+\newcommand{\ol}{\overline}
+\newcommand{\ve}{\varepsilon}
+
+\newcommand{\ben}{\begin{eqnarray*}}
+\newcommand{\een}{\end{eqnarray*}}
+\newtheorem{thm}{Theorem}
+\newtheorem{lem}{Lemma}
+\newtheorem{cor}{Corollary}
+\newtheorem{defn}{Definition}
+\newcommand{\noi}{\noindent}
+\newcommand{\pf}{{\bf Proof}}
+\renewcommand{\&}{and}
+
+%\setlength{\oddsidemargin}{0in} \setlength{\textwidth}{6.5in}
+%\setlength{\topmargin}{0in} \setlength{\textheight}{8.4in}
+\pagestyle{myheadings} \markright{{\sl }}\sloppy
+\setlength\parindent{24pt}
+%\usepackage{lineno}\linenumbers
+\usepackage{relsize}
+%\usepackage{emlines}
+\usepackage{amssymb}
+\usepackage{amsmath}
+\usepackage{graphics}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta, positioning}
+%\usepackage{parskip}
+\usepackage{latexsym}
+\usepackage{amsfonts}
+\usepackage{amsthm}
+\usepackage{graphicx}
+\usepackage{lscape}
+\usepackage{setspace} 
+\usepackage{multirow}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{xcolor}
+\usepackage[colorlinks=true,citecolor=blue,urlcolor=blue,linkcolor=blue]{hyperref}
+\usepackage{apacite}
+\usepackage{comment}
+%\usepackage{subfigure}
+\usepackage{subfig}
+\usepackage{threeparttable}
+\usepackage[sort&compress]{natbib}
+\usepackage{bigints}
+\usepackage{geometry}
+    %\usepackage{showframe} %This line can be used to clearly show the new margins
+\doublespacing
+    \newgeometry{vmargin={40mm}, hmargin={25mm,25mm}} 
+\usepackage{endnotes}
+%\let\footnote=\endnote
+\usepackage{calc}
+\newlength{\depthofsumsign}
+\setlength{\depthofsumsign}{\depthof{$\sum$}}
+\newlength{\totalheightofsumsign}
+\newlength{\heightanddepthofargument}
+
+\newcommand{\nsum}[1][1.4]{% only for \displaystyle
+    \mathop{%
+        \raisebox
+            {-#1\depthofsumsign+1\depthofsumsign}
+            {\scalebox
+                {#1}
+                {$\displaystyle\sum$}%
+            }
+    }
+}
+\newcommand{\resum}[1]{%
+    \def\s{#1}
+    \mathop{
+        \mathpalette\resumaux{#1}
+    }
+}
+
+\newcommand{\resumaux}[2]{% internally
+    \sbox0{$#1#2$}
+    \sbox1{$#1\sum$}
+    \setlength{\heightanddepthofargument}{\wd0+\dp0}
+    \setlength{\totalheightofsumsign}{\wd1+\dp1}
+    \def\quot{\DivideLengths{\heightanddepthofargument}{\totalheightofsumsign}}
+    \nsum[\quot]%
+}
+
+% http://tex.stackexchange.com/a/6424/16595
+\makeatletter
+\newcommand*{\DivideLengths}[2]{%
+  \strip@pt\dimexpr\number\numexpr\number\dimexpr#1\relax*65536/\number\dimexpr#2\relax\relax sp\relax
+}
+\makeatother
+\date{}
+
+\begin{document}
+
+
+
+\begin{titlepage}
+\title{Trade and Environmental Policies with Special Interest Politics: A case of Asymmetric Information\\ 
+Response Sheet: Referee 2\\
+Old Manuscript ID: JPET-24-02229 [email ref: DL-SW-4-a]}%\footnote{\emph{Acknowledgement}:- We would like to thank Sugata Dasgupta, Amlan Gupta, Sonali Roy, Debabrata Pal and two anonymous referee for detailed comments and audience for their valuable comments at 3rd International conference on South Asian Economic Development-2017 at SAU, New Delhi and PPEP-2017 conference at NIPFP. The usual disclaimer applies.}}
+
+\maketitle
+
+\vspace{5mm}
+\thispagestyle{empty}
+\end{titlepage}
+
+\renewcommand{\thepage}{\arabic{page}}
+\pagestyle{myheadings}
+\newpage
+
+We are thankful to Referee 2 for the invaluable comments on the manuscript. These have been extremely helpful in improving the quality of this work. Each comment has been addressed with sincerity and diligence. It has been a learning experience and we look forward towards the reconsideration for further review of the manuscript. 
+
+In the next section, we address each comment of the referee. For reference, we have included section numbers, page numbers, line numbers, footnote numbers, and equation numbers from the original manuscript.
+
+\section{Responses to comments}
+
+\begin{itemize}
+\item[(1)] I appreciate the effort the authors put in setting up the baseline case, but it is perhaps too extensive. Given that the contribution and main results of the paper relate to the setting with asymmetric information, the authors could significantly shorten the description of the baseline case, referring to existing literature, in order to get to their contribution faster.
+
+\textbf{Response} We have condensed the Introduction and Literature Review sections, Sections 1 and 2, by retaining the most relevant studies related to the research questions in the paper. 
+
+The baseline model of complete information has also been shortened and most of the derivations have been moved to Appendices A, B, and C.
+
+\item[(2)] In general, all key results should be stated more clearly and proven more rigorously.
+\begin{itemize}
+\item[(a)] Proposition 1 is just the definition of the chosen equilibrium concept and should not be presented as a contribution.
+
+\textbf{Response} This definition attributed to the study by Grossman and Helpman, 1995. This has now been cited and not added as a proposition.
+
+\item[(b)] There is no proof for proposition 2. More explanation is required to link equations 25 and 26 to proposition 2.
+
+\textbf{Response} Appendices B and C (pgs. 39-47) provide a detailed proof of Proposition 2 (Propositions 1 and 2 in the new manuscript). Equations 25 and 26 (Equations 37 and 38) have been explained in detail on pgs. 17-20. 
+
+Line no. 356, Section 3.6: Without loss of generality, if the home country is an importer (exporter), equilibrium import tariff (export tax) is inversely related to the proportional rate of change in foreign export supply (foreign import demand). This is given by the term (A1) eq.37. It also relates to the elasticity of foreign export supply (foreign import demand). The home country's market power is tied with the inverse of this measure and the potential gains from trade rises as $|\eta^*|$ declines. Import tariff (export tax) is higher when the proportional rate of change of foreign export supply (foreign import demand) is lower. Since an import tariff (export tax) raises (lowers) the domestic price of a good relative to the international price, a less elastic foreign export supply (foreign import demand) in absolute value is relatively less sensitive to the lower (higher) international price. Thus, the term (A1) is positive (negative) if the home country is an importer (exporter) of the good. 
+
+Import tariff (export subsidy) also depends on the change in foreign production and hence, emissions. Higher levels of global pollution induces domestic governments to raise protection through import tariffs or export subsidies, which lowers foreign production owing to a fall in the international price. It is also rising in the relative weight placed on foreign emissions. Thus, higher levels of import tariff (export subsidy) corrects for the negative externality generated by production abroad. This is reflected in the term (A2) in eq.37. The numerator is positive and captures the total change in foreign emissions on account of a change in foreign prices. The denominator gives the slope of the export supply (import demand) function of the foreign country, which is positive (negative). Therefore, (A2) is always positive. Importing nations can impose tariffs on goods based on the carbon emissions associated with the production in the host country to protect interests of domestic industries amid foreign competition from production of goods at lower costs owing to relatively less stringent environmental regulations. Import tariffs could also act as mechanisms for carbon border adjustments (CBAs), which aims to disincentivise foreign producers from engaging in production that is deemed environmentally harmful. Similarly, countries may subsidise exports to protect domestic industries facing foreign competition on account of lower costs of production abroad, where environmental regulations are lax.
+
+Equilibrium trade policy (import tariff/export subsidy) depends on these two components; (A1) captures the terms-of-trade motive, and (A2) gives the foreign emission reduction motive. The equilibrium import tariff will always be positive if the home country is an importer as both (A1) and (A2) are positive. When the home country is an exporter, (A1) is negative and (A2) is positive. In that case, equilibrium export subsidy may be positive, negative or zero, depending on the relative strengths of the two terms. If (A1) outweighs (is less than) (A2), the home country imposes an export tax (export subsidy). If the price sensitivity of foreign import demand is lower, the home government will be more inclined to impose an export tax, which eventually raises the international price and increases its market power and the gains from trade. When this effect outweighs the emission reduction effect of an export subsidy, the home government chooses an export tax. When the negative term-of-trade effect exactly equals to the positive emission reduction effect, there is free trade.
+
+Equilibrium environmental tax, given by eq.38 comprises two components, namely, the effects of political support (term (B1)) and the effects of environmental damage in the home country (term (B2)). Organised sectors ($I_J=1$) enjoy an environmental subsidy by peddling political support to the incumbent as (B1) is negative, given that $\alpha_J \in (0,1)$ and $X_p>0$. The incumbent, however, places weight to general welfare of voters and hence taxes domestic production that reflects total marginal damage (given by the term (B2)), which is always positive, which implies that environmental damage is regulated by a positive environmental tax. Equilibrium pollution tax will be positive (negative) when the environmental damage outweighs (is less than) the effect of political support. Therefore, the incumbent government may compromise with poor environmental quality if it places a higher value on political support from industry lobbies. This is also captured by the parameter $\lambda$ in the denominator of (B1). A lower value of $\lambda$ indicates that the incumbent government places a smaller weight on the average welfare of the common voter. This increases the tax subsidy secured by the organised sector, which is polluting in nature. On the contrary, an unorganised sector ($I_J=0$), always suffers a positive pollution tax as the two effects, namely, political support and considerations for environmental protection are reinforced. It must be noted that as the relative weight placed on the average social welfare rises, the effect of political support on pollution tax diminishes,
+
+\begin{equation} \tag{39}
+lt_{\lambda \to \infty} \tau^0=\frac{K}{X_p}(1-\gamma)E_X X_p;
+\label{eq.39}
+\end{equation}
+
+which implies that the distortion caused by influences of industry lobbies for lax regulations falls in magnitude and the equilibrium pollution tax approaches the Pigouvian level.
+
+Unlike equilibrium pollution tax, the incumbent's choice of trade policy independent of the political influence. The equilibrium trade policy is used to exploit the potential gains from trade and address the environmental degradation from pollution generated from the production abroad. Resultantly, the equilibrium outcomes exhibit separability as each policy addresses specific goals of the incumbent.
+
+
+While in a broader sense, these results are closely related to the study on production and trade policy by \cite{schleich2000environmental}, it does not provide a detailed analysis of trade policies in an exporting country and the circumstances under which the optimal trade policy is an export tax/export subsidy or even free trade. Furthermore, an organised sector may be subject to an environmental tax if the marginal damage from pollution is sufficiently high. In such a case, the incumbent's general welfare motive and prospects of being re-elected to power outweighs the value of campaign contributions from industry lobbies. Hence, mere existence of lobbies and their campaign contributions are not sufficient to alter environmental policies in favour of the organised sector. These results lead Propositions 2 and 3, which extend the results from \cite{schleich2000environmental}.
+
+\item[(c)] The proof of proposition 3 is incomplete. The authors only show the ``only if" direction but not the ``if" direction.
+
+\textbf{Response} Complete proof of Proposition 3 can be found on pgs. 24-26.
+
+Line no. 535, Section 3.7.3: In order to achieve the subgame perfect Bayesian Nash equilibrium, the incentive scheme/contract must meet the participation constraint and be Bayesian incentive compatible (BIC). 
+
+The participation constraint is given by
+\beq \tag{49}
+G(\boldsymbol{T}(\lambda)) \geq G_0(\boldsymbol{T}(\lambda));
+\label{eq.49}
+\end{equation}
+where
+\beq \tag{50}
+G_0(\boldsymbol{T}(\lambda))=\lambda W(\boldsymbol{T}(\lambda));
+\label{eq.50}
+\end{equation}
+which implies that the the incentive scheme/contract must guarantee at least the reservation utility, $G_0$ to the incumbent, that is, the utility it would receive in case it did not accept the contract and hence earn zero contribution. 
+
+The BIC constraint ensures that an incumbent would always prefer a contract designed for its true weight attached to the welfare of the general voters relative to campaign contributions. The direct revelation mechanism,\footnote{A direct revelation mechanism is defined as a mapping $g(.)$ from $\Lambda$ to $\mathcal{H}_i$, expressed as $g(\lambda)=(T_i(\lambda), C_i(\boldsymbol{T}(\lambda))) \;\; \forall \;\;\lambda \in\Lambda$. Perfect commitment by any lobby $i$ implies an offer of contribution $C_i(\boldsymbol{T}(\hat{\lambda}))$ for the announced policy vector $T_i(\hat{\lambda})$ if the incumbent announces the parameter, $\lambda$ as $\hat{\lambda}$ for any $\hat{\lambda} \in \Lambda$.} $(\boldsymbol{T}(\hat{\lambda}),C_i(\boldsymbol{T}(\hat{\lambda})) \;\;\forall\;\; i$ being truthful, we have
+\beq \tag{51}
+\rlap{\rule[.3ex]{0\linewidth}{.1pt}}\rlap{\rule{0\linewidth}{.1pt}}
+\lambda W(\boldsymbol{T}(\lambda))+\nsum[1]^n_{i=1} C_i(\boldsymbol{T}(\lambda)) \geq \lambda W(\boldsymbol{T}(\hat{\lambda}))+\nsum[1]^n_{i=1} C_i(\boldsymbol{T}(\hat{\lambda})); \; \; \text{for any pair}\; (\lambda, \hat{\lambda}) \in \Lambda^2;
+\label{eq.51}
+\end{equation}
+
+Eq.51 asserts that if the incumbent with a weight attached to the welfare of the general voters relative to campaign contributions, $\lambda$ accepts the contract, its aggregate utility is at least as good as the aggregate utility if it were to announce the parameter, $\hat{\lambda}$ instead of its true value, $\lambda$.
+
+Condition 51 implies
+\beq \tag{52}
+\rlap{\rule[.3ex]{0\linewidth}{.1pt}}\rlap{\rule{0\linewidth}{.1pt}}
+\lambda W(\boldsymbol{T}(\lambda))+\nsum[1]^n_{i=1} C_i(\boldsymbol{T}(\lambda)) \geq \lambda W(\boldsymbol{T}(\lambda '))+\nsum[1]^n_{i=1} C_i(\boldsymbol{T}(\lambda ')); 
+\label{eq.52}
+\end{equation}
+and
+\beq \tag{53}
+\rlap{\rule[.3ex]{0\linewidth}{.1pt}}\rlap{\rule{0\linewidth}{.1pt}}
+\lambda 'W(\boldsymbol{T}(\lambda '))+\nsum[1]^n_{i=1} C_i(\boldsymbol{T}(\lambda ')) \geq \lambda ' W(\boldsymbol{T}(\lambda))+\nsum[1]^n_{i=1} C_i(\boldsymbol{T}(\lambda)); 
+\label{eq.53}
+\end{equation}
+for any pair $(\lambda, \lambda ') \in \Lambda^2$.
+
+From eq.52 and eq.53, we have
+\beq \tag{54}
+\rlap{\rule[.3ex]{0\linewidth}{.1pt}}\rlap{\rule{0\linewidth}{.1pt}}
+\lambda W(\boldsymbol{T}(\lambda))+\nsum[1]^n_{i=1} C_i(\boldsymbol{T}(\lambda)) \geq \lambda ' W(\boldsymbol{T}(\lambda '))+\nsum[1]^n_{i=1} C_i(\boldsymbol{T}(\lambda '))+(\lambda-\lambda ')W(\boldsymbol{T}(\lambda '));
+\label{eq.54}
+\end{equation}
+and 
+\beq \tag{55}
+\rlap{\rule[.3ex]{0\linewidth}{.1pt}}\rlap{\rule{0\linewidth}{.1pt}}
+\lambda ' W(\boldsymbol{T}(\lambda '))+\nsum[1]^n_{i=1} C_i(\boldsymbol{T}(\lambda ')) \geq \lambda W(\boldsymbol{T}(\lambda))+\nsum[1]^n_{i=1} C_i(\boldsymbol{T}(\lambda))+(\lambda '-\lambda)W(\boldsymbol{T}(\lambda));
+\label{eq.55}
+\end{equation}
+which simplify to
+\beq \tag{56}
+G(\boldsymbol{T}(\lambda)) \geq G(\boldsymbol{T}(\lambda'))+(\lambda-\lambda')W(\boldsymbol{T}(\lambda'));
+\label{eq.56}
+\end{equation}
+and 
+\beq \tag{57}
+G(\boldsymbol{T}(\lambda ')) \geq G(\boldsymbol{T}(\lambda))+(\lambda'-\lambda)W(\boldsymbol{T}(\lambda));
+\label{eq.57}
+\end{equation}
+respectively.
+
+Adding constraints eq.56 and eq.57, we obtain
+
+\beq \tag{58}
+(\lambda-\lambda')[W(\boldsymbol{T}(\lambda))-W(\boldsymbol{T}(\lambda'))] \geq 0
+\label{eq.58}
+\end{equation}
+Eq.58 shows incentive compatibility requires that the social welfare function $W(\lambda)$ is monotone and non-decreasing in $\lambda$.
+
+
+Using the constraints in eq.56 and eq.57, we have
+\beq \tag{59}
+(\lambda-\lambda ')W(\boldsymbol{T}(\lambda ')) \leq G(\boldsymbol{T}(\lambda))-G(\boldsymbol{T}(\lambda ')) \leq (\lambda-\lambda ')W(\boldsymbol{T}(\lambda)).
+\label{eq.59}
+\end{equation}
+As $\lambda ' \to \lambda$, $W(\boldsymbol{T}(\lambda))$ gives the derivative of $G(\boldsymbol{T}(\lambda))$ at $\lambda$, if differentiable at $\lambda$.
+Therefore,
+\beq \tag{60}
+\frac{\partial G(\boldsymbol{T}(\lambda))}{\partial \lambda}=W(\boldsymbol{T}(\lambda));
+\label{eq.60}
+\end{equation}
+which, by the fundamental theorem of calculus, can be expressed as 
+\beq \tag{61}
+G(\boldsymbol{T}(\lambda))=G(\boldsymbol{T}(\lambda '))+\int_{\lambda '}^{\lambda} W(\boldsymbol{T}(s)) ds.
+\label{eq.61}
+\end{equation}
+Therefore, incentive compatibility implies eq.58, eq.60  and eq.61 hold.
+
+Now, we show that if conditions eq.58, eq.60 and eq.61 hold then the incentive compatibility constraints are satisfied. Eq.61 shows that the weighted welfare function of incumbents of different types based on the parameter, $\lambda$, is pinned down by the pure social welfare function and value of the weighted welfare function of the incumbent with the lowest value of the parameter $\lambda$, $G(\boldsymbol{T}(\lambda '))$.
+
+If $\lambda ' \leq \lambda$, then from condition eq.58, we have
+\beq \tag{62}
+W(\boldsymbol{T}(\lambda ')) \leq W(\boldsymbol{T}(\lambda)); \;\; \lambda, \lambda ' \in \Lambda
+\label{eq.62}
+\end{equation}
+
+Further, from condition eq.61
+\beq \tag{63}
+G(\boldsymbol{T}(\lambda))=G(\boldsymbol{T}(\lambda '))+\int_{\lambda '}^{\lambda} W(\boldsymbol{T}(s)) ds 
+\geq G(\boldsymbol{T}(\lambda '))+\int_{\lambda '}^{\lambda} W(\boldsymbol{T}(\lambda ')) ds
+=G(\boldsymbol{T}(\lambda '))+(\lambda-\lambda ')W(\boldsymbol{T}(\lambda ')).
+\label{eq.63}
+\end{equation}
+Similarly, if $\lambda '>\lambda$, then
+\beq \tag{64}
+G(\boldsymbol{T}(\lambda))=G(\boldsymbol{T}(\lambda '))-\int_{\lambda}^{\lambda '} W(\boldsymbol{T}(s)) ds 
+\geq G(\boldsymbol{T}(\lambda '))-\int_{\lambda}^{\lambda '} W(\boldsymbol{T}(\lambda ')) ds
+=G(\boldsymbol{T}(\lambda '))+(\lambda-\lambda ')W(\boldsymbol{T}(\lambda ')).
+\label{eq.64}
+\end{equation}
+
+The above results are summarised in Proposition 3.
+
+\item[(d)] Propostion 4, the main result of the paper, lacks a proper proof.
+
+\textbf{Response} Detailed proof of Proposition 4 is included in Appendix D (line no. 964, pgs. 47-54).
+
+\begin{itemize}
+\item[(i)] Appendix B does not show how equations 50 and 51 are derived. Similarly, the authors should show how equations (23) and (24) are derived.
+
+\textbf{Response} Complete derivation of equations 50 and 51 (equations 68 and 69 in the new manuscript) is included in Appendix D (line no. 964, pgs. 47-54). Equations 23 and 24 (equations 33 and 34 in the new manuscript) have been derived in Appendix C (line no. 852, pgs. 40-47).
+
+
+\item[(ii)] It is not clear why part (b) in proposition 4 is true. Whether the optimal environmental tax is lower compared to the complete information case depends on the sign of $(\psi-\alpha)$. The authors should provide a proof that this expression always has the same sign.
+
+\textbf{Response} I sincerely apologise for the mistake with notations. Instead of $(\psi-\alpha)$, it will be $(I_J-\alpha_J)$, which is positive for $I_J=1$ (sector is organised) and negative (sector is unorganised) for $I_J=0$, given $\alpha_J \in (0,1)$. Detailed proof has been included in Appendix D (line no. 964, pgs. 47-54).
+
+\end{itemize}
+\end{itemize}
+
+ \item[(3)] The baseline case is very similar to Schleich and Orden (2000). I would like to see how the baseline model and the relevant results differ between the papers. Proposition 2 doesn’t
+seem to be a new contribution. It seems to be exactly the same as the corresponding result in Schleich and Orden (2000). If this is the case, the authors should be careful not to appear as if they are taking credit for someone else’s work. If the results, on the other hand, are different, the authors need to clearly explain the difference.
+
+\textbf{Response} While in a broader sense, these results are closely related to the study on production and trade policy by \cite{schleich2000environmental}, it does not provide a detailed analysis of trade policies in an exporting country and the circumstances under which the optimal trade policy is an export tax/export subsidy or even free trade. Furthermore, an organised sector may be subject to an environmental tax if the marginal damage from pollution is sufficiently high. In such a case, the incumbent’s general welfare motive and prospects of being re-elected to power outweighs the value of campaign contributions from industry lobbies. Hence, mere existence of lobbies and their campaign contributions are not sufficient to alter environmental policies in favour of the organised sector. This is a novel result which is not examined in \cite{schleich2000environmental}. These results lead to Propositions 1 and 2 (line no. 414, pgs 19-20, Section 3.6).
+
+\item[(4)] The authors should explain how the contribution schedules are determined.
+\begin{itemize}
+\item[(i)] The authors claim that each lobby maximizes, for every policy vector, equation 12, i.e. $W_i-C_i$ where $W_i$ and $C_i$ are sector specific welfare and contribution schedules, respectively. However, it is not clear how contribution schedules influence the policy chosen by the government. As currently stated on page 9, it seems optimal for every lobby to contribute nothing. The selected equilibrium notion seems to suggest that the lobbies don’t maximize equation 12 as currently stated. Is there some feasibility condition that is missing (e.g., that the government would like to choose the given policy under the proposed contribution), or some other unstated condition that connects contributions to policies? This needs to be explained better.
+
+\textbf{Response} The determination of the contribution schedules and conditions characterising the equilibrium outcomes have been discussed in detail in Appendix C (line no. 853, pgs. 40-43). The conditions for the determination of equilibrium contributions have also been discussed in Section 3.8 (line no.641, pgs. 30-31). The feasible allocation restricts contributions to be non-negative and not exceeding the aggregate income of the lobby's members.
+
+The model is based on a one-shot game which is a menu auction as defined in \cite{bernheim1986menu}. In the process of competitive bidding, bidders (here lobbies) submit offers contingent upon the various possible actions (here policies) of the auctioneer (here the incumbent). In the context of first-price menu auctions, the lobbies pay their announced offers once the policies that maximise the incumbent’s payoff are announced. Both parties do not renege on their commitments (discussed in footnote 21, pg.12). 
+
+It is possible that the set of contribution schedules that induces the incumbent to choose an equilibrium policy vector is not unique. Different equilibrium campaign contributions by lobby groups are associated with different sets of equilibrium contribution schedules, which results in different net benefits accruing to the members of a lobby group. It is in this context, the assumption of truthful contribution schedules becomes relevant. A truthful contribution schedule reflects true preference of the lobby everywhere. The lobby pays the incumbent for any policy $\boldsymbol{T}$ the excess of lobby $i$'s gross welfare at $\boldsymbol{T}$ relative to some base level of welfare $b_i$, a scalar. Truthful contribution schedules imply that the net welfare of lobby $i$ will be $b_i$ whenever the lobby makes a positive contribution to the incumbent in equilibrium. The lobby, therefore, intends to make $b_i$ as large as possible, which implies paying lower $C_i$ not beyond an extent where the incumbent deviates from the equilibrium policy vector $\boldsymbol{T^0}$ to some alternative policy vector that comes in conflict with its interests. If $\boldsymbol{T'}$ is the equilibrium policy vector chosen by the incumbent when contributions are zero, lobby $i$ can determine $b_i$ which would ensure that the incumbent is indifferent in choosing between $\boldsymbol{T'}$ and $\boldsymbol{T^0}$. Considering this value as $b^0_i$, lobby $i$ makes zero contributions if the policy vector chosen by the incumbent is $\boldsymbol{T'}$. This will hold if $W_i(\boldsymbol{T})\leq b^0_i\;\; \forall\;\;i \in J$, otherwise any lobby will have an incentive to raise $b^0_i$, and thereby make smaller contributions until the constraint that contributions must be non-negative becomes binding. Under such circumstances, the lobby contributes nothing and the equilibrium policy vector will coincide with the scenario where the specific-factor owners represented by the lobby is politically unorganised (line no. 883, pg. 41-42, Appendix C). 
+
+The political process is characterised by each lobby submitting a contribution schedule conditional upon the array of policy outcomes that maximises the joint welfare of its members. The incumbent, on the other hand, maximises its objective function that is a weighted sum of total contributions received and aggregate welfare of the general voters, where the parameter, $\lambda$ is the weight placed on aggregate welfare of the general voters relative to total contributions from the lobbies. The goals of each lobby and the incumbent is reconciled through setting of an equilibrium policy vector that maximises the joint welfare of each lobby as well as the objective function of the incumbent. This is evident from eq.19, where the policy vector is the choice variable in the optimisation problem. Here, the incumbent's policy choice is primarily driven by the contributions from lobbies and the welfare of the general voters. Once the offer of contributions is made by the lobbies, the incumbent sets the policies all by itself (line no. 466, pg. 21, Section 3.7).
+
+
+\item[(ii)] While the authors provide some additional discussion of the contributions in the case when information is asymmetric (page 19), it is not clear how contribution schedules differ under asymmetric information. This needs to be formally defined and proved.
+
+\textbf{Response} This has been explained in Section 3.7 (line no. 466, pg. 21) as well as in footnote 29 on pg. 22. Contribution schedules under complete information have been discussed in Appendix C (line no. 854, pgs. 40-43) and that incomplete information in Section 3.8 (line no. 641, pgs. 30-31).
+
+
+
+\end{itemize}
+\item[(5)] I understand that the model in the baseline case is based on Schleich and Orden (2000), but the model lacks clarity and there are some mistakes. I listed a few points below.
+\begin{itemize}
+\item[(a)] How is environmental damage related to vectors of producer prices (as in equation 2)? It might be that the price vectors are related to the production of non-numeraire goods, but this is not shown.
+
+\textbf{Response} Emissions are increasing in the level of production of the non-numeraire goods, and hence, depend on producer prices. We assume the emission intensity to be unity, that is, one unit of output of non-numeraire goods generates one unit of emission. Therefore, the environmental damage is a weighted average of emissions in the domestic and the foreign country from the production of non-numeraire goods, which depend on producer prices. The damage function obeys standard properties. An increase in domestic (foreign) producer price of good $X_i (X^*_i)$ leads to a rise in domestic (foreign) emissions at an increasing rate (Section 3.1, line no. 159, pgs. 5-6, and footnotes 9 and 10).
+
+\item[(b)] Why does the disutility from environmental damage not appear in equation 6 (as in Schleich and Orden (2000))?
+
+\textbf{Response} We apologise for the mistake. Environmental damage has now been included in eq.5 (Section 3.1,pg. 7, and footnote 16). 
+
+Net consumer surplus from consumption of  non-numeraire goods is given by
+\beq \tag{5}
+S(\textbf{q})=\boldsymbol{j'u}-\boldsymbol{q'd}-\xi;
+\label{eq.5}
+\end{equation}
+where $\boldsymbol{j}=(1\; 1\; 1....1)'$, $\boldsymbol{u}=(u_1\; u_2\; u_3......u_n)'$;  and $\boldsymbol{d}=(d_1(q_1)\; d_2(q_2)\; d_3(q_3).....d_n(q_n))'$. Here, $\boldsymbol{u}$ denotes the vector of gross consumer surplus and $\boldsymbol{d}$ is the vector of home country demand, respectively. Environmental damage adversely affect utility and hence gross consumer surplus.
+
+Since, a consumer spends the remaining income on consumption of the numeraire good, the indirect utility function is given as
+\beq \tag{6}
+V(\boldsymbol{q}, I)=I-\boldsymbol{q'd}+\boldsymbol{j'u}-\xi=I+S(\boldsymbol{q}).
+\label{eq.6}
+\end{equation}
+
+\item[(c)] Consumers consume non-numeraire goods produced both in the home and foreign country. This is not reflected in the utility function. Due to the trade policy, there is a wedge between domestic prices and foreign prices. Why is a same price vector used in the budget constraint (3) for all non-numeraire goods regards of whether the goods are imported or exported?
+
+\textbf{Response} This has been explained in Section 3.1 (pgs. 5-6, footnotes 8 and 13).
+
+Utility function: The utility function captures the satisfaction derived from consumption different types of goods (which may be homogeneous or differentiated, domestically produced or imported from abroad). Since the present model is based on the standard assumption of perfect competition, both domestically produced goods and imported foreign goods are identical or perfect substitutes for each other (either of the same variety, or of same quality).Therefore, it does not matter what composition of the units of good $X_i$ is consumed (what proportion of it is domestically produced and what proportion is foreign produced). So, imported `units' are included in the sub-utility $\nsum[1]_{i=1}^{n}u_i(c_{X_i})$. However, when home produced and foreign produced varieties are different, then imports (or, imported varieties) do matter for utility, and do enter the utility function. The utility function, under such circumstances, takes the following form: 
+
+$U_k = c_Z+ \nsum[1]_{i=1}^{n}u_i(c_{X_i},c^*_{X_i})-\xi$, where $c^*_{X_i}$ is the imported variety and it differs in quality from $c_{X_i}$, which is the home variety. 
+
+When markets are not perfectly competitive, countries may engage in intra-industry trade and in trade in differentiated products, which allows a consumers to easily distinguish between home and foreign varieties of a good.
+
+
+Budget Constraint: When the policymaker wishes to regulate imports and provide protection to local industries from foreign competition, it can impose import tariffs on the goods imported from the overseas. Domestic protection entails protection of the import-competing sectors from more efficient foreign producers by raising the price of both imports and the locally produced goods in the import-competing sector of the domestic country imposing import tariffs. Since both the home produced non-numeraire goods and their imports from the overseas are homogeneous, identical and perfect substitutes, the import tariff raises the domestic price (both consumer and producer price) of imports as well as the locally produced non-numeraire goods. As a result, local producers gain in terms of local market share and producer surplus. Consumers, on the other hand, lose as they pay a higher price for the goods consumed, regardless of them being locally produced or imported and the consumer surplus falls. Therefore, the import tariff raises the consumer and producer price of both the locally produced goods and their import and it is impossible to distinguish between the two types of goods. 
+
+If the home country is an exporter of non-numeraire goods, then the policymaker may provide subsidies on exports which raises the domestic price of the exported good relative to the international price and induces domestic producers to increase exports. 
+
+These results alter in case of import subsidy and export taxes, where the domestic price falls relative to the international price and disincentivises domestic producers to produce more for home sales and for exports, respectively.
+
+\item[(d)] Why is the demand function $d_i(q_i)$ the inverse of $\frac{\partial u_i}{\partial c_{X_i}}$?
+
+\textbf{Response} This has been explained in Section 3.1 (footnote 14, pg. 7).
+
+The utility maximisation problem for the non-numeraire goods yields the first-order condition where the consumer price of good $i$ equals the marginal utility from consumption of the good, which is a function of ${{c_X}_i}$. Now, the demand for the non-numeraire good can be expressed in terms of the consumer price by using the inverse of the term capturing the marginal utility from consumption.
+
+\item[(e)] The vector, $u$, in equation 5 is a vector of utilities. It is not clear why this is referred to as the gross consumer surplus?
+
+\textbf{Response} This has been explained in Section 3.1 (footnote 15, pg. 7).
+
+The measure of consumer surplus is based on the Marshallian demand. A rational consumer maximises his utility from consumption of a good at a point where the subjective valuation exactly equals the market valuation. While the subjective valuation is captured by the marginal utility, $MU$ from consumption of the good, the market valuation is reflected in the price of the good, $q$. $MU$ is central to consumer's decision making as it captures the gains from consuming an additional unit. In equilibrium, the marginal utility must  equal to the price of the good, that is, $MU=q$, which is known as the equi-marginal principle. If the marginal utility exceeds the price, the consumer consumes more of the product. Consumption lessens when the marginal utility falls below the price of the product. This result follows from the law of diminishing marginal utility from consumption of a good. Therefore, levels of marginal utility for different prices yield the quantities of a good that a consumer wishes to buy. As $MU$ decreases, the consumer's willingness to pay for additional units of the good decreases resulting in lower quantity demanded.Therefore, the demand curve is reflects the downward sloping marginal utility curve.
+
+Now, gross consumer surplus (or the total willingness to pay) is measured by the area under the demand curve, which is based on the downward sloping marginal utility curve. Mathematically, 
+
+$S_G=\bigintsss_0^{\overline{x}} q(c_X)dc_X=\bigintsss_0^{\overline{x}} \frac{\partial u}{\partial c_X}d c_X$
+
+where $S_G$ is gross consumer surplus, $q(c_X)$ is the inverse demand function, and $\frac{\partial u(c_X)}{\partial c_X}$ is the marginal utility from consumption. 
+
+The expression for $S_G$ simplifies to $u(c_X)$, which is the utility function itself. Hence, in an n-commodity space, the vector of utilities would capture the gross consumer surplus.
+
+Net consumer surplus, $S(q)$ is gross consumer surplus , $S_G$ less the total payment made for $\overline{x}$ units less the total disutility from pollution.
+
+\item[(f)] The profit function is undefined and there are no production functions.
+
+\textbf{Response} The production structure for both the numeraire good and the non-numeraire goods sectors has been explained in detail in Appendix A (line no.824, pgs. 37-39).
+
+\item[(g)] The offshore/world price of the good, $\omega_i$ should be explained better. How is it endogenously determined?
+
+
+\textbf{Response} The offshore price is endogenously determined as both the trading countries are large enough to influence this price through trade and environmental policies. A detailed discussion can be found in Section 3.1 (pg.6, footnotes 11 and 12).
+
+The international price is endogenously determined in the model as both the trading countries are large enough to influence the terms-of-trade. In standard theory of international trade, if a country implements policies that affect both domestic as well as international prices of traded goods, then the country is termed as `large'. In contrast, if a small country implements policies that affect trade flows, the impact is reflected only through changes in domestic prices of traded goods as the international prices remain unaffected. In order words, small countries are too small to influence international prices through changes in trade policies and only affect domestic prices of traded goods. As a result, small countries consider the international price as exogenously given. The international market reaches equilibrium where total demand equals total supply and the equilibrium international price is determined. This price lies between the domestic price and the international price. For example, if the home country is large and it imposes an import tariff on a good, there are two effects: (i) the domestic price of the imported good rises; (ii) the international price of the imported good falls. The resultant effects are on account of the import tariff that causes a disequilibrium in the market. When the import tariff results in a rise in domestic price of the good, the demand for imports falls. This results in a excess supply of the good in the international market which pulls down the international price. On the contrary, if the home country is small, an import tariff would lead to a rise in the domestic price of the good only [effect (ii) will be zero]. While the rise in the domestic price of the good decreases the quantity demanded in the domestic country, the magnitude of this decrease is too small to cause an excess supply in the international market  and a subsequent decline the international price, which is deemed to be exogenous. As a result, the equilibrium international price in case of trade between large countries directly depends on the trade policies implemented in the domestic country and is endogenously determined in the model.
+
+This is also evident from the expressions 16, and (B.11)-(B.14) in Appendix B (pg. 40).
+
+
+\item[(h)] On page 9, the authors state that voters can ``by no means influence the incumbent”. However, given that the government takes social welfare into account, which in turn is
+affected by voter preferences, does this not suggest that voter preferences would influence the incumbent?
+
+\textbf{Response} This has been explained in Section 3.4.1 (line no. 234, pg.10).
+
+A subset of owners of sector-specific inputs may jointly pursue their common interest to the incumbent government. The inherent assumption made here is that members of such groups overcome the free rider problem. Further, the set of organised industries is assumed to be exogenously given. These groups, referred to as lobbies, finance campaign funding for the incumbent government in exchange of policies (trade and environmental ones) set in their favour. The incumbent values campaign contributions as a source to finance election spending, such as campaigning through advertisements, political consulting, and travel costs.
+
+The unorganised individuals who may or may not be owners of specific factor inputs may also bid for policies that benefit them. However, it is assumed that their offers in terms of campaign contributions are too small to influence the incumbent's policy choices. The campaign contribution could be small on account of limited income to the factor owner or limited stakes in the policies chosen. Therefore, it is assumed that the politically unorganised individuals fail to influence the influence the incumbent to choose policies in their favour. 
+
+The incumbent chooses policies based on its own preferences, which is assumed to be exogenous. The preference could be interpreted as a relative weight attached to average social welfare compared to the campaign contributions by the industry lobbies. Since the incumbent faces the optimisation problem, the relative weight attached to average social welfare compared to campaign contributions is solely governed by the incumbent's preferences. The assumption of perfect knowledge about preferences over average social welfare ensures that the incumbent's preference coincides with the preference of an average voter, which is exogenously given. Perfect information about the exogenous voter precludes any divergence in preferences between voters and the incumbent, which allows the incumbent to choose policies based on the same fixed preference as that of an average voter. Therefore, voter preference being common knowledge, is taken as given, and enters the incumbent's objective function as the incumbent's preference over average social welfare.
+
+\item[(i)] Does there exist an upper bound for $a$, the weight placed on social welfare in equation (14)? Are there any constraints on the value of $a^M$ on page 15?
+
+\textbf{Response} The parameter $a$ ($\lambda$ in the new manuscript) lies between $0$ and infinity. 
+
+By the definition of eq.14, an alternative linear specification could be 
+\begin{equation*}
+G=\lambda^{(1)} \nsum[1]_{i \in J}C_i(\boldsymbol{t , \tau;\;t^*, \tau^*})+ \lambda^{(2)} \bigg[W(\boldsymbol{t , \tau;\;t^*, \tau^*})-\nsum[1]_{i \in J}C_i(\boldsymbol{t , \tau;\;t^*, \tau^*})\bigg];
+\end{equation*}
+
+where $\lambda^{(1)}$ is the weight attached to campaign contributions and $\lambda^{(2)}$ is the weight placed on net aggregate welfare. 
+
+Maximising $G$ is equivalent to maximising $G$ in eq.14, where 
+\begin{equation*}
+\lambda=\frac{\lambda^{(2)}}{\lambda^{(1)}-\lambda^{(2)}}
+\end{equation*}
+
+It is assumed that the incumbent values one monetary unit of the campaign fund more than one monetary unit in the hands of the general voters, that is $\lambda^{(1)}>\lambda^{(2)}$. Therefore, there is no restriction on the size of the weight $\lambda$.
+
+A higher (lower) value of $\lambda$ implies that the incumbent values the welfare of the general voters more (less) than campaign contributions. The value of $\lambda$ can be as large as possible, where the incumbent's affinity towards campaign contributions is sufficiently low (Section 3.4.1, pg. 11, footnote 20).
+
+The parameter $a^M$ ($\bar{\lambda}$ in the new manuscript) is the upper bound of the random variable, $\lambda$ 's probability distribution.
+
+This has been explained in Section 3.7.1 (line no. 507, pg. 22, and footnote 30).
+
+Each lobby has a prior knowledge about the distribution of $\lambda$, which is drawn from $\Lambda=[0, \bar{\lambda}] \subset \mathbb{R}$ with a cumulative distribution function $F(\lambda)$ and a density function $f(\lambda)>0$ on $[0, \bar{\lambda}]$, where $\bar{\lambda}$ denotes the strictly positive upper bound of the support of the random variable $\lambda$. Further, the distribution of $\lambda$ is common knowledge and both parties are risk-neutral.
+
+For the probability density function $f(\lambda)$, the support is given by $\lambda \in [0,\bar{\lambda}]$. The parametric restriction on $\bar{\lambda}$ would typically depend on the explicit form of the probability density function. For example, if $\Lambda $ follows a continuous uniform distribution, that is, $\Lambda \sim U(\lambda_1,\lambda_2)$, with $-\infty<\lambda_1<\lambda_2 <\infty$, the lower and the upper bounds are $\lambda_1$and $\lambda_2$, respectively, with both $\lambda_1,\lambda_2 \in \mathbb{R}$.
+
+\item[(j)] How is “feasibility” defined in part (b) in proposition 1?
+
+\textbf{Response} The feasibility conditions require ontributions to be non-negative. This has been explained in detail in Appendix B (line no. 852, pgs. 40-43).
+
+\item[(k)]  The authors should show how equation (17) is derived. How is this equation related to the claim that the government chooses policies by maximizing the joint welfare of each lobby and the objective function of the government? It would be a good idea to explain and justify this statement.
+
+\textbf{Response} This has been explained in detail beginning from line no. 466, pg. 21, Section 3.7.
+
+\item[(l)] The authors could do a better job motivating the structure of the game. It seems that lobbies first state contribution schedules, then the government chooses a policy and subsequently receives contributions in accordance with the stated schedules. Is this in line with how lobbying works in the real world? From my understanding, it is common for lobbyists to provide contributions to candidates before the election (after which policies are set), not after.
+
+\textbf{Response} A detailed discussion on this aspect is added in Section 3.4.1 on pg. 12, footnote 21. 
+
+The model departs from a sequential move game to a one-shot game which is a menu auction as defined in \cite{bernheim1986menu}. In the process of competitive bidding, bidders (here lobbies) submit offers contingent upon the various possible actions (here policies) of the auctioneer (here the incumbent). In the context of first-price menu auctions, the lobbies pay their announced offers once the policies that maximise the incumbent's payoff are announced. Both parties do not renege on their commitments. 
+
+Under a sequential-move game, the election process would play a crucial role in defining the political equilibrium. In the real world, lobbies may make contributions to the incumbent before the election. Alternatively, there are instances of electoral competition where candidates compete in vote share, which eventually determines policy outcomes. The present model abstracts from such scenarios, focusing on a one-shot simultaneous-move game between the lobbies and the incumbent, without explicitly modelling the  election process.
+
+\end{itemize}
+
+\item[(6)] The authors claim that one of their contributions is to explore the nexus between trade and environmental policies. However, it is not clear what the authors’ conclusions are with respect to how these are related.
+
+\textbf{Response} The nexus has been explained in Section 3.6 (line no. 334, pgs. 16-17).
+
+\item[(7)] It is not clear how the weight $a$ affects the contribution schedules proposed by the lobbies. This should be explained in more detail.
+
+\textbf{Response} Section 3.8 (line no. 642, pgs. 31-31, and Proposition 5) explain how the weight $a$ ($\lambda$ in the new manuscript) affects the contribution schedules proposed by the lobbies. 
+
+It is found that contribution fall with a rise in $\lambda$.
+
+\item[(8)] The paper is often inconsistent in its terminology. Many concepts are referred to with different words, some of which are not always clearly defined. This makes the paper harder to read than it needs to be as it is not always clear whether there is a distinction when different terms are used.
+
+\textbf{Response} This has been addressed in the revised throughly and terminologies are now consistent throughout the paper.
+
+\item[(9)] The term incentive scheme is not clearly defined. It first refers to the contribution schedule of lobbies. However, later on, it seems to refer to the policy vector of the government.
+
+\textbf{Response} The incentive scheme has been explained in Section 3.7 (pgs. 20-21, 23-24, eq. 47, 48, and footnote 27).
+
+An incentive contract is a contract between two parties that elicits some remuneration from one to the other on certain desired outcomes. Such contracts arise when one party (the principal), whose lack of time or lack of ability to perform certain tasks lead to delegation of tasks to the other party (the agent). For example, when information is costly, it is quite likely that a buyer would be less informed about the quality of a product sole in the market than the seller. This information gap has severe implications on the bilateral contract between the two parties. The design of the contract must be such that it induces information revelation by the agent, which is accomplished by giving up some positive information rent to the agent. Since the information rent is costly to the principal, it faces a trade-off between allocative efficiency and costly information rent. The contract must satisfy two constraints, namely, the participation constraint, and the incentive compatibility constraint, where the former ensures that the contract must ensure at least the reservation utility of the agent, and the latter induces truth-telling by the agent on the private information. 
+
+Once the contract is offered to the agent, he/she may accept or reject it. If the offer is accepted, the agent maximises its utility, given the contract received. The principal maximises a Bayesian expected utility, based on the probability distribution of the possible types (here a continuum of values of the weight attached to the welfare of the general voters relative to campaign contributions by the incumbent) of the agent. Conditional upon the type of the agent, the principal pays the remuneration.
+
+
+Incentive contracts are one-shot bilateral relationships that are governed by some legal framework and implicitly enforced by a court of law, where both parties are bound by the terms of the contract.
+
+The contracting variables in the present model are the policies, $T_i(\lambda)$ and the contributions received by the incumbent from lobby $i$, that is, $C_i(\boldsymbol{T}(\lambda))$, given the policies of $n-1$ sectors, $T_{j,j \neq i}(\lambda)$. Let $\mathcal{H}_i$ be the set of feasible allocations for lobby $i$ which implies 
+\begin{equation} \tag{47}
+\mathcal{H}_i=\{(T_i(\lambda), C_i(\boldsymbol{T}(\lambda))): T_i \in \mathbb{R}, C_i(\boldsymbol{T}(\lambda)) \in \mathbb{R_+}\}
+\label{eq.47}
+\end{equation}
+The feasible allocation restricts contributions to be non-negative and not exceeding the aggregate income of the lobby's members. Moreover, these allocations are included in the contract that is enforceable by a court of law and any deviations from the desired outcomes by either the incumbent or the lobbies are subject to penalties.
+
+Let the optimal contract for lobby $i$ be given by
+\beq \tag{48}
+\psi_i(\lambda)=\{T^{**}_i(\lambda),C_i(\boldsymbol{T}(\lambda))^{**}\}.
+\label{eq.48}
+\end{equation}
+
+
+\item[(10)] The paper assumes BIC throughout, which ensures that the government will announce its true type. However, the authors could explain why either the assumption of BIC or the conditions that ensure it in Proposition 3 is reasonable.
+
+\textbf{Response} This is explained in the response to comment 2(c). The explanation and the proof appear on pgs. 24-26 of Section 3.7.3 (line no.535).
+
+\item[(11)] The authors write that they are using a direct revelation mechanisms on page 35, but the lobbies do not reveal their types in the game. It is not clear why $C(\hat{a})$ is a direct revelation mechanism.
+
+\textbf{Response} The focus of the mechanism design is truth Nash equilibria. It implies that an agent of type $\lambda$ would always prefer to reveal $\lambda$ over any other value, $\lambda '$, where $\lambda, \lambda ' \in \Lambda$ as it gives higher utility. Discussion on truthful contribution schedules is included in Appendix C (line no. 853, pgs. 40-43).
+
+\item[(12)] The properties of $\boldsymbol{T}(a)$ are not described beyond the IR and BIC constraints. Without more information on the functional form of $\boldsymbol{T}(a)$, it’s not clear that the FOC is given by (44).
+
+\textbf{Response} We are thankful to the referee for pointing this out. All necessary corrections have been made. We could prove the incentive compatibility conditions without using explicit forms of $\boldsymbol{T}(a)$. This can be found in Section 3.7.3 (line no.536, pgs. 24-26, and Proposition 3).
+
+\item[(13)] The objectives of the lobbies are confusing. The paper suggests that lobbies choose contribution schedules. However, equation 47 implies that lobbies choose both contribution schedules and policies when maximizing the joint welfare of its members. This is inconsistent with what is described in the baseline case and the stages of the game.
+
+\textbf{Response} This has been explained in Section 3.7 (line no. 466, pg. 21)
+
+\item[(14)] The statement that the expression in equation 52 gives the probability of coming across ``a more honest politician” can easily be misinterpreted. The variable $a$ measures the benevolence of a government, not how honest a government is if honesty is interpreted as truth telling. The authors have already assumed that truth telling is always the best response for the government.
+
+\textbf{Response} We have rephrased the sentence in Section 3.7.3 (line no. 588, pg. 28). The sentence now reads as,...`the probability of coming across a more benevolent politician, conditional upon having found a politician with a certain degree of benevolence captured by the weight attached to the welfare of the general voters relative to campaign contributions, say, $\lambda$.'
+
+\item[(15)] The authors write: ``The incumbent chooses an environmental policy to cater to the demands of political action groups (expression (51)). This is in sharp contrast to the results in Grossman and Helpman (1994,9). Equilibrium environmental tax at home depends not only on a but also the distribution of $a$.” This conclusion seems misleading since the $a$-parameter also appears in Grossman and Helpman (1994, 1995). The key difference seems to be that the distribution of $a$ doesn’t appear in their results and it is not clear why this difference is important or interesting.
+
+\textbf{Response} The parameter $a$ ($\lambda$ in the new manuscript) affects the trade policy in \cite{grossman1994protection} and \cite{grossman1995trade}. However, in our study, we find that this parameter does not affect trade policy. Instead, it affects equilibrium environmental policy. Therefore, our study shows that in the presence of two policy instruments, the incumbent uses trade policy to address the market power and correct for the negative externality from production in the foreign country, unlike \cite{grossman1994protection} and \cite{grossman1995trade} where political considerations play a key role in determining optimal trade policies. We also find that in our study, the incumbent uses environmental policy to cater to the demands of special interest groups as well as to address the negative externality from home production.
+
+This has been explained in Section 3.7.3 (line no. 592, pgs. 28-29).
+
+\item[(16)] In equation 51, how is $\alpha$ different from $\alpha_L$?
+
+\textbf{Response} There has been a typo in equation 51 (equation 69 in the new manuscript). This term will be $\alpha_L$ ($\alpha_J$ in the new manuscript) instead of $\alpha$. The change has been made.
+
+\item[(17)] The authors seem to follow the convention of writing vectors in bold font, but they apply this convention inconsistently. They should also make sure to use the correct mathematical operations whenever dealing with vectors.
+
+\textbf{Response} We apologise for the inconsistency. The new manuscript has been thoroughly revised and all vector notations and operations have been applied with consistency.
+
+\item[(18)] The introduction is too long and poorly written. Much of the text is redundant and it is not always made clear why it is relevant to the paper. It also appears biased in some places.
+
+\textbf{Response} I am thankful to the referee for pointing this out. The introduction has been rewritten in a concise manner (line no. 19, pgs. 1-2), retaining the information that is relevant for developing the motivation of the paper. Authors' statements have been substantiated by several examples in the real world (in footnotes 1, 2, 3) and supplemented with data from reliable sources such as the World Bank.
+
+\item[(19)] The subscript $i$ is missing in the left-hand side of equation 48 and in equation 49.
+
+\textbf{Response} The subscript $i$ has been added in equation 48 and in equation 49 (equation 66 and in equation 67 in the new manuscript) on pg. 27 under Section 3.7.3. The notations are $C_i(\boldsymbol{T}(\lambda))$ and $\alpha_i$.
+
+\item[(20)] On page 17, the authors write: ``Since the incentive compatibility constraint implies that truth telling is in the best interest for the principal,...”. Shouldn’t ``principal” be ``agent” in this sentence, since the government is the agent?
+
+\textbf{Response} I apologise for the mistake. The government is the agent in the model. The relevant section has been reworked while addressing Comment 2(c).
+
+\item[(21)] If the purpose of Appendix B is to prove equations 50 and 51, the authors should provide a complete rather than partial proof.
+
+\textbf{Response} Complete derivation of equations 50 and 51 and proof of Proposition 4 (equations 68 and 69 in the new manuscript) is included in Appendix D (line no. 964, pgs. 47-54).
+
+
+
+\end{itemize}
+
+
+
+\newpage
+%\section{References}
+\bibliographystyle{apalike}
+\bibliography{Paper1}
+\end{document}
